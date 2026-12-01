@@ -55,6 +55,21 @@
           "ci/hermetic/artifacts.lock.yaml"
         ]
       }
+    },
+    {
+      "matchDepNames": [
+        "kubearchive/kubearchive"
+      ],
+      "postUpgradeTasks": {
+        "commands": [
+          "update_artifacts_lockfile -f \"$RENOVATE_POST_UPGRADE_COMMAND_DATA_FILE\""
+        ],
+        "dataFileTemplate": "[{{#each upgrades}}{\"packageFile\": \"{{{packageFile}}}\"}{{#unless @last}},{{/unless}}{{/each}}]",
+        "executionMode": "branch",
+        "fileFilters": [
+          "ci/hermetic/artifacts.lock.yaml"
+        ]
+      }
     }
   ],
   "customManagers": [
@@ -82,6 +97,17 @@
       "matchStrings": [
         "- download_url:.*openshift-client-linux-(?<currentValue>.*)\\.tar\\.gz",
         "- download_url:.*ocp/(?<currentValue>.*)/openshift-client-linux.*"
+      ]
+    },
+    {
+      "customType": "regex",
+      "datasourceTemplate": "github-releases",
+      "managerFilePatterns": [
+        "/artifacts.lock.yaml/"
+      ],
+      "depNameTemplate": "kubearchive/kubearchive",
+      "matchStrings": [
+        "- download_url:.*github\\.com/kubearchive/kubearchive/releases/download/(?<currentValue>[^/]+)/kubectl-ka-.*"
       ]
     }
   ],
