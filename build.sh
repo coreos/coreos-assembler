@@ -122,6 +122,28 @@ install_ocp_tools() {
         tar zxf "$oc_archive" oc
     fi
     mv oc /usr/bin
+    install_kubearchive_plugin
+}
+
+# The KubeArchive oc/kubectl plugin is used to query resources from
+# Konflux clusters, such as PipelineRuns, which are pruned from the cluster
+# shortly after they complete but are kept in KubeArchive.
+install_kubearchive_plugin() {
+    local goarch
+    case "${arch}" in
+        x86_64) goarch=amd64 ;;
+        aarch64) goarch=arm64 ;;
+        *) return ;; # No kubectl-ka builds for other architectures
+    esac
+    if [ "${NO_NETWORK:-0}" == "0" ]; then
+        curl -fL -o kubectl-ka "https://github.com/kubearchive/kubearchive/releases/latest/download/kubectl-ka-linux-${goarch}"
+    else
+        local ka_binary=""
+        ka_binary=$(find /*/output/deps/generic/ -name "kubectl-ka-linux-${goarch}")
+        cp "$ka_binary" kubectl-ka
+    fi
+    install -m 0755 kubectl-ka /usr/bin/kubectl-ka
+    rm kubectl-ka
 }
 
 make_and_makeinstall() {
