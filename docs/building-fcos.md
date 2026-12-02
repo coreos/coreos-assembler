@@ -97,7 +97,7 @@ cosa() {
    fi
    set -x
    podman run --rm -ti --security-opt=label=disable --privileged                                          \
-              --userns=keep-id:uid=1000,gid=1000                                                          \
+              --userns=keep-id:uid=1000,gid=1000 --group-add=wheel                                        \
               -v=${PWD}:/srv/ --device=/dev/kvm --device=/dev/fuse                                        \
               --tmpfs=/tmp -v=/var/tmp:/var/tmp --name=cosa                                               \
               ${REGISTRY_AUTH_FILE:+-v=$REGISTRY_AUTH_FILE:$REGISTRY_AUTH_FILE:ro -e REGISTRY_AUTH_FILE}  \
