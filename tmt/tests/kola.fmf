@@ -7,6 +7,12 @@
   duration: 1h
   order: 50
 
+# Verifies passwordless sudo works for the builder user.
+/sudo-chain:
+  test: ./sudo-chain.sh
+  duration: 15m
+  order: 40
+
 # Runs the ext.kola-ci-self* suite to validate coreos-assembler tooling itself.
 /test-kola-self:
   test: ./test.sh
