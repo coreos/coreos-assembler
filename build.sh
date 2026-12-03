@@ -171,9 +171,9 @@ configure_user(){
     # for the cases where we have --privileged in the container run for other reasons.
     # At some point we may make this the default.
     getent passwd builder || useradd builder --uid 1000 -G wheel,kvm,kvm78,kvm124,kvm232
-    echo '%wheel ALL=(ALL) NOPASSWD: ALL' > /etc/sudoers.d/wheel-nopasswd
+    echo 'builder ALL=(ALL) NOPASSWD: ALL' > /etc/sudoers.d/builder-nopasswd
     # Contents of /etc/sudoers.d need not to be world writable
-    chmod 600 /etc/sudoers.d/wheel-nopasswd
+    chmod 600 /etc/sudoers.d/builder-nopasswd
 
     # Allow the builder user to run rootless podman
     # Referenced at: https://github.com/containers/podman/issues/4056#issuecomment-1245715492
