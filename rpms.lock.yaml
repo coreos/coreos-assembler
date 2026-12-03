@@ -403,13 +403,6 @@ arches:
     name: flac-libs
     evr: 1.5.0-8.fc44
     sourcerpm: flac-1.5.0-8.fc44.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/44/Everything/x86_64/os/Packages/f/fontconfig-2.17.0-4.fc44.x86_64.rpm
-    repoid: fedora
-    size: 284841
-    checksum: sha256:2ba589fefa79fd1f5afe5c7b7e632cfe2e8f2eaeb37834100bc8215f1621a805
-    name: fontconfig
-    evr: 2.17.0-4.fc44
-    sourcerpm: fontconfig-2.17.0-4.fc44.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/44/Everything/x86_64/os/Packages/f/fonts-filesystem-5.0.0-2.fc44.noarch.rpm
     repoid: fedora
     size: 9111
@@ -4022,20 +4015,20 @@ arches:
     name: crun
     evr: 1.30-1.fc44
     sourcerpm: crun-1.30-1.fc44.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/c/cryptsetup-2.8.8-1.fc44.x86_64.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/c/cryptsetup-2.8.9-1.fc44.x86_64.rpm
     repoid: updates
-    size: 366153
-    checksum: sha256:abfd6e5a190868a1979a47322ec55329232afe700f7bdb486b2bad3cec170942
+    size: 374400
+    checksum: sha256:3f546e3564207779697a34c8c66bde3ba76366627214fb4f49493a69048b5f24
     name: cryptsetup
-    evr: 2.8.8-1.fc44
-    sourcerpm: cryptsetup-2.8.8-1.fc44.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/c/cryptsetup-libs-2.8.8-1.fc44.x86_64.rpm
+    evr: 2.8.9-1.fc44
+    sourcerpm: cryptsetup-2.8.9-1.fc44.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/c/cryptsetup-libs-2.8.9-1.fc44.x86_64.rpm
     repoid: updates
-    size: 644372
-    checksum: sha256:76b604d13be697c0e82c6c2b441d361ba1da6d3854e37c01e96461b653dbdb37
+    size: 663409
+    checksum: sha256:acbeaaa61e46e73827bcbec62ad119c817b497206436010d5359f532c2ec0c88
     name: cryptsetup-libs
-    evr: 2.8.8-1.fc44
-    sourcerpm: cryptsetup-2.8.8-1.fc44.src.rpm
+    evr: 2.8.9-1.fc44
+    sourcerpm: cryptsetup-2.8.9-1.fc44.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/c/cups-filesystem-2.4.19-3.fc44.noarch.rpm
     repoid: updates
     size: 12613
@@ -4232,6 +4225,13 @@ arches:
     name: file
     evr: 5.48-2.fc44
     sourcerpm: file-5.48-2.fc44.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/f/fontconfig-2.17.0-5.fc44.x86_64.rpm
+    repoid: updates
+    size: 285500
+    checksum: sha256:0f88dad57728513afeced74365792c9513823af1c41079e3aafadd54d32d8c0f
+    name: fontconfig
+    evr: 2.17.0-5.fc44
+    sourcerpm: fontconfig-2.17.0-5.fc44.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/f/freetype-2.14.3-1.fc44.x86_64.rpm
     repoid: updates
     size: 454638
@@ -4701,20 +4701,20 @@ arches:
     name: koji-utils
     evr: 1.36.1-1.fc44
     sourcerpm: koji-1.36.1-1.fc44.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/k/krb5-pkinit-1.22.2-4.fc44.x86_64.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/k/krb5-pkinit-1.22.3-1.fc44.x86_64.rpm
     repoid: updates
-    size: 64015
-    checksum: sha256:a1d5629e0c4e736b711f2df045a0097e08bbfa5ed104d467c364cd974cf4ccda
+    size: 65728
+    checksum: sha256:12b5f4eb385350db2700eb077bc399ea1c3850172728ac6ed1d9f396b30e7053
     name: krb5-pkinit
-    evr: 1.22.2-4.fc44
-    sourcerpm: krb5-1.22.2-4.fc44.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/k/krb5-workstation-1.22.2-4.fc44.x86_64.rpm
+    evr: 1.22.3-1.fc44
+    sourcerpm: krb5-1.22.3-1.fc44.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/k/krb5-workstation-1.22.3-1.fc44.x86_64.rpm
     repoid: updates
-    size: 437194
-    checksum: sha256:e13d4661fa97f368f0f33835ae27a8514d1e77c3ae1dfb55b6e043309419485f
+    size: 439657
+    checksum: sha256:3fc39bb62e5d398cc6c45a5517230a8f8c5f268551ed00c806820301d1987296
     name: krb5-workstation
-    evr: 1.22.2-4.fc44
-    sourcerpm: krb5-1.22.2-4.fc44.src.rpm
+    evr: 1.22.3-1.fc44
+    sourcerpm: krb5-1.22.3-1.fc44.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/l/less-710-2.fc44.x86_64.rpm
     repoid: updates
     size: 237159
@@ -4834,13 +4834,13 @@ arches:
     name: libcomps
     evr: 0.1.25-1.fc44
     sourcerpm: libcomps-0.1.25-1.fc44.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/l/libdav1d-1.5.4-1.fc44.x86_64.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/l/libdav1d-1.5.5-1.fc44.x86_64.rpm
     repoid: updates
-    size: 680802
-    checksum: sha256:d57ae8940af083d51d26b88c2c50b84dacb7eadf9a959a75ecda0f7f1b08974c
+    size: 682001
+    checksum: sha256:7a8ac47eb6f0eb407a9e78aa642041ee9533fc1a45f5af0b16968d7762b56810
     name: libdav1d
-    evr: 1.5.4-1.fc44
-    sourcerpm: dav1d-1.5.4-1.fc44.src.rpm
+    evr: 1.5.5-1.fc44
+    sourcerpm: dav1d-1.5.5-1.fc44.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/l/libdeflate-1.26-1.fc44.x86_64.rpm
     repoid: updates
     size: 70014
@@ -4925,13 +4925,13 @@ arches:
     name: libglusterfs0
     evr: 11.2-8.fc44
     sourcerpm: glusterfs-11.2-8.fc44.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/l/libgsf-1.14.60-1.fc44.x86_64.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/l/libgsf-1.14.61-3.fc44.x86_64.rpm
     repoid: updates
-    size: 278566
-    checksum: sha256:c2bc54dc467e0e042cf3da8ff97634d252aeab503be93f5b6df77863f09be229
+    size: 282639
+    checksum: sha256:1aac5971550a02164f86bb98055f1c7db4ef4b5b3381f788bb9b072338c409c8
     name: libgsf
-    evr: 1.14.60-1.fc44
-    sourcerpm: libgsf-1.14.60-1.fc44.src.rpm
+    evr: 1.14.61-3.fc44
+    sourcerpm: libgsf-1.14.61-3.fc44.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/l/libguestfs-1.60.1-2.fc44.x86_64.rpm
     repoid: updates
     size: 1249784
@@ -5002,13 +5002,13 @@ arches:
     name: libjxl
     evr: 1:0.11.2-3.fc44
     sourcerpm: jpegxl-0.11.2-3.fc44.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/l/libkadm5-1.22.2-4.fc44.x86_64.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/l/libkadm5-1.22.3-1.fc44.x86_64.rpm
     repoid: updates
-    size: 81953
-    checksum: sha256:93f150ffbdf266fcaa3140312b86e6982bb89528965c47de7e1114d1b20e1a5d
+    size: 83174
+    checksum: sha256:d17b6441adf63662aff520d8a670837c279c94c1b25ee2848a31971429ff472d
     name: libkadm5
-    evr: 1.22.2-4.fc44
-    sourcerpm: krb5-1.22.2-4.fc44.src.rpm
+    evr: 1.22.3-1.fc44
+    sourcerpm: krb5-1.22.3-1.fc44.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/l/liblastlog2-2.41.6-1.fc44.x86_64.rpm
     repoid: updates
     size: 25004
@@ -5394,41 +5394,41 @@ arches:
     name: mercurial
     evr: 7.2.4-1.fc44
     sourcerpm: mercurial-7.2.4-1.fc44.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/m/mesa-dri-drivers-26.2.7-1.fc44.x86_64.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/m/mesa-dri-drivers-26.2.8-1.fc44.x86_64.rpm
     repoid: updates
-    size: 14510425
-    checksum: sha256:808f4a09150ec551303a46992aa8217af4ca695660a654251097fe730e7aeb24
+    size: 14516146
+    checksum: sha256:56b116396231254f4e9a9848df50ce2dbce5e01802c752c6c4ecfeaee8be2d7d
     name: mesa-dri-drivers
-    evr: 26.2.7-1.fc44
-    sourcerpm: mesa-26.2.7-1.fc44.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/m/mesa-filesystem-26.2.7-1.fc44.x86_64.rpm
+    evr: 26.2.8-1.fc44
+    sourcerpm: mesa-26.2.8-1.fc44.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/m/mesa-filesystem-26.2.8-1.fc44.x86_64.rpm
     repoid: updates
-    size: 9566
-    checksum: sha256:e97748d5baa859ce143b8f0954eae48c3132cf982ab41e312f491bc5a4b59683
+    size: 9672
+    checksum: sha256:03d1ad527ebf784f00d387e1bfd1122fe9ac5a213ef5c7f91aaaab7c2ffcb1a1
     name: mesa-filesystem
-    evr: 26.2.7-1.fc44
-    sourcerpm: mesa-26.2.7-1.fc44.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/m/mesa-libEGL-26.2.7-1.fc44.x86_64.rpm
+    evr: 26.2.8-1.fc44
+    sourcerpm: mesa-26.2.8-1.fc44.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/m/mesa-libEGL-26.2.8-1.fc44.x86_64.rpm
     repoid: updates
-    size: 144629
-    checksum: sha256:392f8ce745f3154334ab1b890b8ec389b4b8a5f20d5e57b2cdff5144080c0de2
+    size: 144761
+    checksum: sha256:a0c1550a54c785526e8250ce0ff143946f43e4871f59e394eb3d26dde6f2016e
     name: mesa-libEGL
-    evr: 26.2.7-1.fc44
-    sourcerpm: mesa-26.2.7-1.fc44.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/m/mesa-libGL-26.2.7-1.fc44.x86_64.rpm
+    evr: 26.2.8-1.fc44
+    sourcerpm: mesa-26.2.8-1.fc44.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/m/mesa-libGL-26.2.8-1.fc44.x86_64.rpm
     repoid: updates
-    size: 142352
-    checksum: sha256:5c3a8c49a079ed80f225846141a0d0074099227bce7e6ea114c49f4174ccbd7d
+    size: 142429
+    checksum: sha256:d50562dbe392a644b3d7420f4de93b0c2beece83be117166c12e0c971cacd0f1
     name: mesa-libGL
-    evr: 26.2.7-1.fc44
-    sourcerpm: mesa-26.2.7-1.fc44.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/m/mesa-libgbm-26.2.7-1.fc44.x86_64.rpm
+    evr: 26.2.8-1.fc44
+    sourcerpm: mesa-26.2.8-1.fc44.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/m/mesa-libgbm-26.2.8-1.fc44.x86_64.rpm
     repoid: updates
-    size: 15722
-    checksum: sha256:aecdcdd3b267e3af7db4fb6c7ed4f618364ac2fb749464182c3c35a16c13e544
+    size: 15821
+    checksum: sha256:7be6f96d6950ecb18dc2840cf12c4e2efbe3f78c7777e207203f29521e3efd8b
     name: mesa-libgbm
-    evr: 26.2.7-1.fc44
-    sourcerpm: mesa-26.2.7-1.fc44.src.rpm
+    evr: 26.2.8-1.fc44
+    sourcerpm: mesa-26.2.8-1.fc44.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/m/mt7xxx-firmware-20261124-1.fc44.noarch.rpm
     repoid: updates
     size: 32063551
@@ -5541,48 +5541,48 @@ arches:
     name: ngtcp2-crypto-gnutls
     evr: 1.22.1-1.fc44
     sourcerpm: ngtcp2-1.22.1-1.fc44.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/n/nspr-4.39.0-8.fc44.x86_64.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/n/nspr-4.41.0-1.fc44.x86_64.rpm
     repoid: updates
-    size: 147885
-    checksum: sha256:7a73b9805ec1edfd879f87a289111776685eb04005abd1b845a390e33ecb5223
+    size: 147841
+    checksum: sha256:2895bbc88a8adfe27fd1dcb161cc37e3cc443553f72e87449f185f6f6c92513e
     name: nspr
-    evr: 4.39.0-8.fc44
-    sourcerpm: nss-3.133.0-1.fc44.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/n/nss-3.133.0-1.fc44.x86_64.rpm
+    evr: 4.41.0-1.fc44
+    sourcerpm: nss-3.134.0-1.fc44.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/n/nss-3.134.0-1.fc44.x86_64.rpm
     repoid: updates
-    size: 785304
-    checksum: sha256:eb6d5665db8c1f71390966c6b8b6d5324bbbaefbcc872c2e232916be8d9cec6b
+    size: 788359
+    checksum: sha256:f9e4b20cfd64221893656e72ad313ffd181a0964ec91b030e7283a5713e89338
     name: nss
-    evr: 3.133.0-1.fc44
-    sourcerpm: nss-3.133.0-1.fc44.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/n/nss-softokn-3.133.0-1.fc44.x86_64.rpm
+    evr: 3.134.0-1.fc44
+    sourcerpm: nss-3.134.0-1.fc44.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/n/nss-softokn-3.134.0-1.fc44.x86_64.rpm
     repoid: updates
-    size: 460293
-    checksum: sha256:e5031a3c6ce1ea9a1aeda1e0784fe0b075884a5e836094d25b4a578784424edb
+    size: 463642
+    checksum: sha256:ff72ee6979a9a0d9ab96f01c8a8c50d5208ebefa92b4a9d82576c0d37fb53677
     name: nss-softokn
-    evr: 3.133.0-1.fc44
-    sourcerpm: nss-3.133.0-1.fc44.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/n/nss-softokn-freebl-3.133.0-1.fc44.x86_64.rpm
+    evr: 3.134.0-1.fc44
+    sourcerpm: nss-3.134.0-1.fc44.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/n/nss-softokn-freebl-3.134.0-1.fc44.x86_64.rpm
     repoid: updates
-    size: 400427
-    checksum: sha256:bc718f6d5717e0288da70693c89fbf0bede9b0a9be75d07bc267b6e0966d7b29
+    size: 400463
+    checksum: sha256:23aab7ed3fa54fed0a1d8d7a9a8b467655ef967fff868b00e1f2dded5a46c0ab
     name: nss-softokn-freebl
-    evr: 3.133.0-1.fc44
-    sourcerpm: nss-3.133.0-1.fc44.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/n/nss-sysinit-3.133.0-1.fc44.x86_64.rpm
+    evr: 3.134.0-1.fc44
+    sourcerpm: nss-3.134.0-1.fc44.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/n/nss-sysinit-3.134.0-1.fc44.x86_64.rpm
     repoid: updates
-    size: 20783
-    checksum: sha256:f60338cc75a51d86f227d7bd8d2cfa61543d4b141c364353fba41894791ba0db
+    size: 20877
+    checksum: sha256:f54088e9cc11cf949a72cbe37dec3775b612bb3dc53b354d659a0a4d66be9574
     name: nss-sysinit
-    evr: 3.133.0-1.fc44
-    sourcerpm: nss-3.133.0-1.fc44.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/n/nss-util-3.133.0-1.fc44.x86_64.rpm
+    evr: 3.134.0-1.fc44
+    sourcerpm: nss-3.134.0-1.fc44.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/n/nss-util-3.134.0-1.fc44.x86_64.rpm
     repoid: updates
-    size: 93848
-    checksum: sha256:b26a8d93d9152b58ebba99ba81d7c0d1655c2540aba880eaae8ea3666b010406
+    size: 93894
+    checksum: sha256:9384dc0d916650319875c315d036ff379875cefc9e631de217ddd24dfe88fa9d
     name: nss-util
-    evr: 3.133.0-1.fc44
-    sourcerpm: nss-3.133.0-1.fc44.src.rpm
+    evr: 3.134.0-1.fc44
+    sourcerpm: nss-3.134.0-1.fc44.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/n/ntfs-3g-2026.2.25-1.fc44.x86_64.rpm
     repoid: updates
     size: 136242
@@ -5940,13 +5940,13 @@ arches:
     name: perl-lib
     evr: 0.65-525.fc44
     sourcerpm: perl-5.42.3-525.fc44.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/p/perl-libnet-3.16-1.fc44.noarch.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/p/perl-libnet-3.17-1.fc44.noarch.rpm
     repoid: updates
-    size: 132112
-    checksum: sha256:622a47ef969cf6ba2892f420f8a75bed0a9e186b8bba2410d559d0ade896aac9
+    size: 133601
+    checksum: sha256:d83f2776116fe82ea4a4b9a744255b37a74d53575da92400e0a905cd090dcd30
     name: perl-libnet
-    evr: 3.16-1.fc44
-    sourcerpm: perl-libnet-3.16-1.fc44.src.rpm
+    evr: 3.17-1.fc44
+    sourcerpm: perl-libnet-3.17-1.fc44.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/p/perl-libs-5.42.3-525.fc44.x86_64.rpm
     repoid: updates
     size: 2697854
@@ -6108,20 +6108,20 @@ arches:
     name: python-pip-wheel
     evr: 26.0.1-3.fc44
     sourcerpm: python-pip-26.0.1-3.fc44.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/p/python-unversioned-command-3.14.10-1.fc44.noarch.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/p/python-unversioned-command-3.14.10-2.fc44.noarch.rpm
     repoid: updates
-    size: 11984
-    checksum: sha256:e515686790a84721fb4200231792f620521b6b2461253b6bf5bfa2864980b1de
+    size: 12125
+    checksum: sha256:603083798b2e8c385cfbb2f7f384ef438027e3dcacf1821b9c94eb76d565d486
     name: python-unversioned-command
-    evr: 3.14.10-1.fc44
-    sourcerpm: python3.14-3.14.10-1.fc44.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/p/python3-3.14.10-1.fc44.x86_64.rpm
+    evr: 3.14.10-2.fc44
+    sourcerpm: python3.14-3.14.10-2.fc44.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/p/python3-3.14.10-2.fc44.x86_64.rpm
     repoid: updates
-    size: 30236
-    checksum: sha256:6aa9235ef905dbaaaea3c8b0218498c62cff7b8a0f0d84fe4a0c2fc025c703a0
+    size: 30421
+    checksum: sha256:1857def1e80ea7f8e4a07ecdd8a079018458378e4616691571dd5cc1d5b6741b
     name: python3
-    evr: 3.14.10-1.fc44
-    sourcerpm: python3.14-3.14.10-1.fc44.src.rpm
+    evr: 3.14.10-2.fc44
+    sourcerpm: python3.14-3.14.10-2.fc44.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/p/python3-annotated-doc-0.0.6-1.fc44.noarch.rpm
     repoid: updates
     size: 16340
@@ -6269,13 +6269,13 @@ arches:
     name: python3-librepo
     evr: 1.22.0-1.fc44
     sourcerpm: librepo-1.22.0-1.fc44.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/p/python3-libs-3.14.10-1.fc44.x86_64.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/p/python3-libs-3.14.10-2.fc44.x86_64.rpm
     repoid: updates
-    size: 10672326
-    checksum: sha256:59fbfbddf16b51eb0fcf2799764d48ba36e034ae9ea6c06c485343062922eba0
+    size: 10675233
+    checksum: sha256:35a62de0fee4e62179f965046201db8eca5253639f55bcb921540102785dea06
     name: python3-libs
-    evr: 3.14.10-1.fc44
-    sourcerpm: python3.14-3.14.10-1.fc44.src.rpm
+    evr: 3.14.10-2.fc44
+    sourcerpm: python3.14-3.14.10-2.fc44.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/p/python3-libselinux-3.11-2.fc44.x86_64.rpm
     repoid: updates
     size: 217101
@@ -6843,13 +6843,13 @@ arches:
     name: totem-pl-parser
     evr: 3.26.7-1.fc44
     sourcerpm: totem-pl-parser-3.26.7-1.fc44.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/t/tpm2-tss-fapi-4.1.6-1.fc44.x86_64.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/t/tpm2-tss-fapi-4.1.7-1.fc44.x86_64.rpm
     repoid: updates
-    size: 361652
-    checksum: sha256:c9df07d0b80eeffb3c3d31569c43eb06dc5874dbfc7945170bebe147af22ecd4
+    size: 362177
+    checksum: sha256:f5a79f0ffce71da05ff2bc0493d1742f06116502bed4175ca1935ac03a5bff0b
     name: tpm2-tss-fapi
-    evr: 4.1.6-1.fc44
-    sourcerpm: tpm2-tss-4.1.6-1.fc44.src.rpm
+    evr: 4.1.7-1.fc44
+    sourcerpm: tpm2-tss-4.1.7-1.fc44.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/u/unbound-anchor-1.26.2-1.fc44.x86_64.rpm
     repoid: updates
     size: 42021
