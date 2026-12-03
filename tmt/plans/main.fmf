@@ -53,6 +53,7 @@ execute:
   discover+:
     - how: fmf
       test:
+        - sudo-chain
         - init
     - how: fmf
       url: https://github.com/coreos/fedora-coreos-pipeline
