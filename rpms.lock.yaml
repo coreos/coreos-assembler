@@ -963,13 +963,6 @@ arches:
     name: libconfig
     evr: 1.8.2-2.fc44
     sourcerpm: libconfig-1.8.2-2.fc44.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/44/Everything/x86_64/os/Packages/l/libcue-2.3.0-14.fc44.x86_64.rpm
-    repoid: fedora
-    size: 36246
-    checksum: sha256:12d6a2723a8fa2e9fa47474b52295b5955d5f944cd2dcabd2a7ec3d0dbc51b0b
-    name: libcue
-    evr: 2.3.0-14.fc44
-    sourcerpm: libcue-2.3.0-14.fc44.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/44/Everything/x86_64/os/Packages/l/libdatrie-0.2.14-2.fc44.x86_64.rpm
     repoid: fedora
     size: 33850
@@ -4407,20 +4400,27 @@ arches:
     name: gnome-srpm-macros
     evr: 1.0-1.fc44
     sourcerpm: gnome-srpm-macros-1.0-1.fc44.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/g/gnutls-dane-3.8.13-1.fc44.x86_64.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/g/gnutls-3.8.14-1.fc44.x86_64.rpm
     repoid: updates
-    size: 57428
-    checksum: sha256:e0f1139a06958a35dff04cf564deb18e7cbd6afe7df19c082e8996dd27c30583
+    size: 1510192
+    checksum: sha256:54d3089712bf82972ce8f1de0a1a7cab7290934e0d55fa065a9d366cefdb764e
+    name: gnutls
+    evr: 3.8.14-1.fc44
+    sourcerpm: gnutls-3.8.14-1.fc44.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/g/gnutls-dane-3.8.14-1.fc44.x86_64.rpm
+    repoid: updates
+    size: 56209
+    checksum: sha256:a956f284b0f77fc0d53755a8556325fde01f2c11242e077344285374e0c07ccb
     name: gnutls-dane
-    evr: 3.8.13-1.fc44
-    sourcerpm: gnutls-3.8.13-1.fc44.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/g/gnutls-utils-3.8.13-1.fc44.x86_64.rpm
+    evr: 3.8.14-1.fc44
+    sourcerpm: gnutls-3.8.14-1.fc44.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/g/gnutls-utils-3.8.14-1.fc44.x86_64.rpm
     repoid: updates
-    size: 319555
-    checksum: sha256:fe4622592aa6f28da619b0fadcc381a71aa3577792d6e91338e496e531db7fd3
+    size: 317875
+    checksum: sha256:174331ae90a5596d6cb25eb2e4c537d754551eea35912a7a7a65934c5aaa25c0
     name: gnutls-utils
-    evr: 3.8.13-1.fc44
-    sourcerpm: gnutls-3.8.13-1.fc44.src.rpm
+    evr: 3.8.14-1.fc44
+    sourcerpm: gnutls-3.8.14-1.fc44.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/g/golang-1.26.11-2.fc44.x86_64.rpm
     repoid: updates
     size: 1500020
@@ -4659,13 +4659,13 @@ arches:
     name: kbd-misc
     evr: 2.9.0-4.fc44
     sourcerpm: kbd-2.9.0-4.fc44.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/k/kernel-core-7.3.6-200.fc44.x86_64.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/k/kernel-core-7.3.7-200.fc44.x86_64.rpm
     repoid: updates
-    size: 22161121
-    checksum: sha256:f7bb2731a522651b64cab26b27afb2488d51c1253c6d154513d11d663d877614
+    size: 22193413
+    checksum: sha256:20ac59cc4634a99e3f267ed860c1d9616747733c4ad9fb9cd027551037ad771d
     name: kernel-core
-    evr: 7.3.6-200.fc44
-    sourcerpm: kernel-7.3.6-200.fc44.src.rpm
+    evr: 7.3.7-200.fc44
+    sourcerpm: kernel-7.3.7-200.fc44.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/k/kernel-headers-7.3.3-200.fc44.x86_64.rpm
     repoid: updates
     size: 1847618
@@ -4673,20 +4673,20 @@ arches:
     name: kernel-headers
     evr: 7.3.3-200.fc44
     sourcerpm: kernel-headers-7.3.3-200.fc44.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/k/kernel-modules-7.3.6-200.fc44.x86_64.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/k/kernel-modules-7.3.7-200.fc44.x86_64.rpm
     repoid: updates
-    size: 86564873
-    checksum: sha256:7c52f18392b480d637d7933f107fef8ce9f3179b322aae87fd9ab3f7e98c50e9
+    size: 86587413
+    checksum: sha256:d20f84011e750311497fa746c85c99c6c1464e855f0013c58eadbac12490521a
     name: kernel-modules
-    evr: 7.3.6-200.fc44
-    sourcerpm: kernel-7.3.6-200.fc44.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/k/kernel-modules-core-7.3.6-200.fc44.x86_64.rpm
+    evr: 7.3.7-200.fc44
+    sourcerpm: kernel-7.3.7-200.fc44.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/k/kernel-modules-core-7.3.7-200.fc44.x86_64.rpm
     repoid: updates
-    size: 56834305
-    checksum: sha256:f29a1cc17700cb04bb3661466cedff24b7bcefceba455457c5bf640568842d78
+    size: 56849101
+    checksum: sha256:8b3c8beed95edd78f917b71bf43be5d3b2576365c41fd7831c8d63fd6935c50c
     name: kernel-modules-core
-    evr: 7.3.6-200.fc44
-    sourcerpm: kernel-7.3.6-200.fc44.src.rpm
+    evr: 7.3.7-200.fc44
+    sourcerpm: kernel-7.3.7-200.fc44.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/k/koji-1.36.1-1.fc44.noarch.rpm
     repoid: updates
     size: 282003
@@ -4834,6 +4834,13 @@ arches:
     name: libcomps
     evr: 0.1.25-1.fc44
     sourcerpm: libcomps-0.1.25-1.fc44.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/l/libcue-2.4.4-1.fc44.x86_64.rpm
+    repoid: updates
+    size: 38586
+    checksum: sha256:caae2eca8fc69c56545038d6c88e07c8872d4022694791b21625cfc94330e727
+    name: libcue
+    evr: 2.4.4-1.fc44
+    sourcerpm: libcue-2.4.4-1.fc44.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/l/libdav1d-1.5.5-1.fc44.x86_64.rpm
     repoid: updates
     size: 682001
@@ -6899,13 +6906,13 @@ arches:
     name: virt-win-reg
     evr: 1.56.1-1.fc44
     sourcerpm: guestfs-tools-1.56.1-1.fc44.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/v/virtiofsd-1.14.0-1.fc44.x86_64.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/v/virtiofsd-1.15.0-1.fc44.x86_64.rpm
     repoid: updates
-    size: 984787
-    checksum: sha256:a1c993594559c11f54192d1e14eb1aa8dd4b07ba722053b68be8d25e340f8ec3
+    size: 997916
+    checksum: sha256:0970bd6988d6593ba22d67a103d56ebf7165aaf56ed7ef388e2ca42e90dbdabc
     name: virtiofsd
-    evr: 1.14.0-1.fc44
-    sourcerpm: virtiofsd-1.14.0-1.fc44.src.rpm
+    evr: 1.15.0-1.fc44
+    sourcerpm: virtiofsd-1.15.0-1.fc44.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/44/Everything/x86_64/Packages/v/vte-profile-0.84.1-1.fc44.x86_64.rpm
     repoid: updates
     size: 28465
