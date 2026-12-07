@@ -63,6 +63,7 @@ done
 artifact_name_prefix=$(getconfig_def "artifact-name-prefix" "custom-coreos")
 build_version=$(getconfig_def "build-version" "0")
 ostree_container=$(getconfig "ostree-container")
+ostree_container_id=$(getconfig_def "ostree-container-id" "")
 osname=$(getconfig "osname")
 metal_image_size_mb=$(getconfig "metal-image-size")
 cloud_image_size_mb=$(getconfig "cloud-image-size")
@@ -86,11 +87,20 @@ if [ "${osname}" == 'fedora-coreos' ]; then
     buildroot_container_tag="${build_version}-python"
     if ! podman image exists "${container_repo}:${buildroot_container_tag}"; then
         containerfile="/usr/lib/coreos-assembler/Containerfile-osbuild-buildroot"
+        # Reuse the image from local container storage if `cosa build`
+        # left it there; this avoids buildah copying and importing the
+        # whole ociarchive. Otherwise, fall back to the ociarchive, which
+        # must be referenced relative to the build context.
+        if [ -n "${ostree_container_id}" ] && podman image exists "${ostree_container_id}"; then
+            fcos_image="${ostree_container_id}"
+        else
+            fcos_image="oci-archive:$(basename "${ostree_container}")"
+        fi
         podman build \
             --build-arg-file src/config/build-args.conf \
-            --build-arg "FCOS_IMAGE=oci-archive:${ostree_container}" \
+            --build-arg "FCOS_IMAGE=${fcos_image}" \
             -t "${container_repo}:${buildroot_container_tag}" \
-            -f "${containerfile}" /
+            -f "${containerfile}" "$(dirname "${ostree_container}")"
     fi
 fi
 
