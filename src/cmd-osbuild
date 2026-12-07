@@ -187,6 +187,13 @@ generate_runvm_osbuild_config() {
 
     # OStree container ociarchive file path
     ostree_container="${builddir}/$(meta_key images.ostree.path)"
+    # The image ID (config digest) of that ociarchive, so runvm-osbuild can
+    # reuse the image if it's still in local container storage
+    ostree_container_id=""
+    oci_manifest_path=$(meta_key images.oci-manifest.path)
+    if [ "${oci_manifest_path}" != "None" ] && [ -f "${builddir}/${oci_manifest_path}" ]; then
+        ostree_container_id=$(jq -r .config.digest "${builddir}/${oci_manifest_path}")
+    fi
     # If no container_imgref was set let's just set it to some professional
     # looking default. The name of the ociarchive file should suffice.
     container_imgref_default="ostree-image-signed:oci-archive:/$(basename "${ostree_container}")"
@@ -223,6 +230,7 @@ build-version: "${build}"
 container-imgref: "${container_imgref}"
 osname: "${name}"
 ostree-container: "${ostree_container}"
+ostree-container-id: "${ostree_container_id}"
 extra-kargs-string: "${extra_kargs}"
 metal-image-size: "${metal_image_size_mb}"
 cloud-image-size: "${cloud_image_size_mb}"
