@@ -63,6 +63,7 @@ done
 artifact_name_prefix=$(getconfig_def "artifact-name-prefix" "custom-coreos")
 build_version=$(getconfig_def "build-version" "0")
 ostree_container=$(getconfig "ostree-container")
+fcos_image_id=$(getconfig "fcos-image-id")
 osname=$(getconfig "osname")
 metal_image_size_mb=$(getconfig "metal-image-size")
 cloud_image_size_mb=$(getconfig "cloud-image-size")
@@ -88,7 +89,7 @@ if [ "${osname}" == 'fedora-coreos' ]; then
         containerfile="/usr/lib/coreos-assembler/Containerfile-osbuild-buildroot"
         podman build \
             --build-arg-file src/config/build-args.conf \
-            --build-arg "FCOS_IMAGE=oci-archive:${ostree_container}" \
+			--build-arg "FCOS_IMAGE=${fcos_image_id}" \
             -t "${container_repo}:${buildroot_container_tag}" \
             -f "${containerfile}" /
     fi

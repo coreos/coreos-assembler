@@ -187,6 +187,7 @@ generate_runvm_osbuild_config() {
 
     # OStree container ociarchive file path
     ostree_container="${builddir}/$(meta_key images.ostree.path)"
+	fcos_image_id=$(skopeo inspect --raw "oci-archive:${ostree_container}" | jq -r .config.digest)
     # If no container_imgref was set let's just set it to some professional
     # looking default. The name of the ociarchive file should suffice.
     container_imgref_default="ostree-image-signed:oci-archive:/$(basename "${ostree_container}")"
@@ -223,6 +224,7 @@ build-version: "${build}"
 container-imgref: "${container_imgref}"
 osname: "${name}"
 ostree-container: "${ostree_container}"
+fcos-image-id: "${fcos_image_id}"
 extra-kargs-string: "${extra_kargs}"
 metal-image-size: "${metal_image_size_mb}"
 cloud-image-size: "${cloud_image_size_mb}"
