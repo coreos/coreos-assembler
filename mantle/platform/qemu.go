@@ -1998,9 +1998,7 @@ func (builder *QemuBuilder) Exec() (*QemuInstance, error) {
 	// Set up QMP (currently used to switch boot order after first boot on aarch64.
 	// The qmp socket path must be unique to the instance.
 	inst.qmpSocketPath = filepath.Join(builder.tempdir, fmt.Sprintf("qmp-%d.sock", time.Now().UnixNano()))
-	qmpID := "qemu-qmp"
-	builder.Append("-chardev", fmt.Sprintf("socket,id=%s,path=%s,server=on,wait=off", qmpID, inst.qmpSocketPath))
-	builder.Append("-mon", fmt.Sprintf("chardev=%s,mode=control", qmpID))
+	builder.Append("-qmp", fmt.Sprintf("unix:path=%s,server=on,wait=off", inst.qmpSocketPath))
 
 	// Set up the virtio channel to get Ignition failures by default
 	journalPipeR, err := builder.VirtioChannelRead("com.coreos.ignition.journal")
