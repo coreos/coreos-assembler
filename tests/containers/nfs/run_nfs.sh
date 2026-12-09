@@ -22,7 +22,9 @@ function start()
     mount -t nfsd nfsd /proc/fs/nfsd
 
     # -V 3: enable NFSv3
-    /usr/sbin/rpc.mountd -N 2 -V 3
+    # --no-netlink: workaround netlink issue by forcing the use of legacy /proc/net/rpc interfaces.
+    #   See: https://github.com/coreos/fedora-coreos-tracker/issues/2267
+    /usr/sbin/rpc.mountd -N 2 -V 3 --no-netlink
 
     /usr/sbin/exportfs -r
     # -G 10 to reduce grace time to 10 seconds (the lowest allowed)
