@@ -159,7 +159,9 @@ mkdir -p src
  if ! test -e config; then
      case "${source}" in
          /*) ln -s "${source}" config;;
-         *) git clone ${BRANCH:+--branch=${BRANCH}} --depth=1 --shallow-submodules --recurse-submodules "${source}" config
+         *) # Keep enough history for versionary, which computes the build ID
+            # `n` by counting the commits since the lockfile timestamp.
+            git clone ${BRANCH:+--branch=${BRANCH}} --depth=50 --shallow-submodules --recurse-submodules "${source}" config
             # If a commit was specified then we'll fetch and reset
             # the specified branch to that commit. This is useful when
             # doing pipeline builds and targetting a specific commit
