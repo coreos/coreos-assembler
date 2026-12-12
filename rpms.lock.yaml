@@ -1243,13 +1243,6 @@ arches:
     name: libcanberra-gtk3
     evr: 0.30-52.fc45
     sourcerpm: libcanberra-0.30-52.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/libcloudproviders-0.4.1-1.fc45.x86_64.rpm
-    repoid: fedora
-    size: 47832
-    checksum: sha256:1e3d8d78712fd2cb82e0ac42e68805ad5acae72acff8448de1b4a45d1414e138
-    name: libcloudproviders
-    evr: 0.4.1-1.fc45
-    sourcerpm: libcloudproviders-0.4.1-1.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/libconfig-1.8.2-3.fc45.x86_64.rpm
     repoid: fedora
     size: 78351
@@ -1271,13 +1264,6 @@ arches:
     name: libdecor
     evr: 0.2.5-3.fc45
     sourcerpm: libdecor-0.2.5-3.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/libdeflate-1.26-1.fc45.x86_64.rpm
-    repoid: fedora
-    size: 70124
-    checksum: sha256:63753d4515d3f28f403c426f1d4830837e97eb8534ededb51af7bf110a663c79
-    name: libdeflate
-    evr: 1.26-1.fc45
-    sourcerpm: libdeflate-1.26-1.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/libdrm-2.4.134-2.fc45.x86_64.rpm
     repoid: fedora
     size: 170712
@@ -2300,13 +2286,6 @@ arches:
     name: package-notes-srpm-macros
     evr: 0.20-2.fc45
     sourcerpm: package-notes-0.20-2.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/p/pango-1.58.2-1.fc45.x86_64.rpm
-    repoid: fedora
-    size: 377482
-    checksum: sha256:98dffb38486d324625ac221cc6eac1343c37829645d58d3a204dc58934806b16
-    name: pango
-    evr: 1.58.2-1.fc45
-    sourcerpm: pango-1.58.2-1.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/p/paper-2.1.1-11.fc45.x86_64.rpm
     repoid: fedora
     size: 30498
@@ -3770,13 +3749,6 @@ arches:
     name: qt5-srpm-macros
     evr: 5.15.18-3.fc45
     sourcerpm: qt5-5.15.18-3.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/q/qt6-srpm-macros-6.11.2-1.fc45.noarch.rpm
-    repoid: fedora
-    size: 9297
-    checksum: sha256:976a6b603da6a87ff98f1afeafaade6d9daae03cd11ff3244f7fd0832c71a056
-    name: qt6-srpm-macros
-    evr: 6.11.2-1.fc45
-    sourcerpm: qt6-6.11.2-1.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/q/quota-4.11-4.fc45.x86_64.rpm
     repoid: fedora
     size: 201598
@@ -4575,27 +4547,27 @@ arches:
     name: dbip-lite-country
     evr: 2026.11-1.fc45
     sourcerpm: dbip-lite-2026.11-1.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/d/dbus-1.16.4-2.fc45.x86_64.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/d/dbus-1.16.6-1.fc45.x86_64.rpm
     repoid: updates
-    size: 8073
-    checksum: sha256:30804dbfc2dbd1ffe78b4005328d826a0351580b70d7f9499246adee0c9490b1
+    size: 8137
+    checksum: sha256:16a4d38aba9a564080ee407a4a52cdaedaa76532f3cb034fb48a1b98db5ff432
     name: dbus
-    evr: 1:1.16.4-2.fc45
-    sourcerpm: dbus-1.16.4-2.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/d/dbus-common-1.16.4-2.fc45.noarch.rpm
+    evr: 1:1.16.6-1.fc45
+    sourcerpm: dbus-1.16.6-1.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/d/dbus-common-1.16.6-1.fc45.noarch.rpm
     repoid: updates
-    size: 14944
-    checksum: sha256:032c2b4e076d9df061cadefd1e5bee596d8ccb2d2629759a7e8088d76a35270e
+    size: 15005
+    checksum: sha256:7f9bb7281dc5b77de499e6daca94fdf85f12dfdd28654a3d6e8c91e2eef2e1f5
     name: dbus-common
-    evr: 1:1.16.4-2.fc45
-    sourcerpm: dbus-1.16.4-2.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/d/dbus-libs-1.16.4-2.fc45.x86_64.rpm
+    evr: 1:1.16.6-1.fc45
+    sourcerpm: dbus-1.16.6-1.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/d/dbus-libs-1.16.6-1.fc45.x86_64.rpm
     repoid: updates
-    size: 159618
-    checksum: sha256:23cda1f4a50860f34329407d2740830dad1294a450258c052568bb58bca8d5d1
+    size: 159997
+    checksum: sha256:7c3b79556875940742264e975ad946909a475560f69ac22f6579ea09f1a85486
     name: dbus-libs
-    evr: 1:1.16.4-2.fc45
-    sourcerpm: dbus-1.16.4-2.fc45.src.rpm
+    evr: 1:1.16.6-1.fc45
+    sourcerpm: dbus-1.16.6-1.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/d/debugedit-5.4-1.fc45.x86_64.rpm
     repoid: updates
     size: 90050
@@ -5107,6 +5079,13 @@ arches:
     name: libcamera-ipa
     evr: 0.7.2-6.fc45
     sourcerpm: libcamera-0.7.2-6.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/l/libcloudproviders-0.4.2-1.fc45.x86_64.rpm
+    repoid: updates
+    size: 48437
+    checksum: sha256:f6f02ad3abee5e114d84523652d030687be81420276194215ef44c697ef7d9fe
+    name: libcloudproviders
+    evr: 0.4.2-1.fc45
+    sourcerpm: libcloudproviders-0.4.2-1.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/l/libcomps-0.1.25-1.fc45.x86_64.rpm
     repoid: updates
     size: 79947
@@ -5128,6 +5107,13 @@ arches:
     name: libdav1d
     evr: 1.5.5-1.fc45
     sourcerpm: dav1d-1.5.5-1.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/l/libdeflate-1.27-1.fc45.x86_64.rpm
+    repoid: updates
+    size: 77960
+    checksum: sha256:fb4b8cdd56dfa4bc699d4edb0851759f63ae34e7b96671f3b7292830c5f61fcf
+    name: libdeflate
+    evr: 1.27-1.fc45
+    sourcerpm: libdeflate-1.27-1.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/l/libdnf-0.77.0-1.fc45.x86_64.rpm
     repoid: updates
     size: 770787
@@ -5618,6 +5604,13 @@ arches:
     name: osbuild-tools
     evr: 197-1.fc45
     sourcerpm: osbuild-197-1.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/p/pango-1.58.3-1.fc45.x86_64.rpm
+    repoid: updates
+    size: 378003
+    checksum: sha256:590c569c26e217a2d3c043429f6e0e695bd69f33740640de6b8f3982a16cbb6c
+    name: pango
+    evr: 1.58.3-1.fc45
+    sourcerpm: pango-1.58.3-1.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/p/passt-0^20261204.ga39d958-1.fc45.x86_64.rpm
     repoid: updates
     size: 361270
@@ -5968,13 +5961,13 @@ arches:
     name: python3-typing-inspection
     evr: 0.4.5-2.fc45
     sourcerpm: python-typing-inspection-0.4.5-2.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/p/python3-unbound-1.26.2-2.fc45.x86_64.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/p/python3-unbound-1.26.3-1.fc45.x86_64.rpm
     repoid: updates
-    size: 125705
-    checksum: sha256:12f744833372d575940cf9f2998aacc24323977c212c840ba3c0499ce0956eed
+    size: 125050
+    checksum: sha256:5b5671ce1769291ab2ada90aff9e1af06c07fe20898ea15b67d16c38bbf6d88a
     name: python3-unbound
-    evr: 1.26.2-2.fc45
-    sourcerpm: unbound-1.26.2-2.fc45.src.rpm
+    evr: 1.26.3-1.fc45
+    sourcerpm: unbound-1.26.3-1.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/p/python3-urllib3+socks-2.8.0-3.fc45.noarch.rpm
     repoid: updates
     size: 10425
@@ -6486,6 +6479,13 @@ arches:
     name: qemu-user-static-xtensa
     evr: 2:11.1.3-1.fc45
     sourcerpm: qemu-11.1.3-1.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/q/qt6-srpm-macros-6.12.1-1.fc45.noarch.rpm
+    repoid: updates
+    size: 9299
+    checksum: sha256:41f0a763a585ce8d0ba6d44f7ab9c5f101d1d309cd871dcc6cd3e3b43d1d839f
+    name: qt6-srpm-macros
+    evr: 6.12.1-1.fc45
+    sourcerpm: qt6-6.12.1-1.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/r/realtek-firmware-20261124-1.fc45.noarch.rpm
     repoid: updates
     size: 7783796
@@ -6654,20 +6654,20 @@ arches:
     name: tpm2-tss-fapi
     evr: 4.2.3-1.fc45
     sourcerpm: tpm2-tss-4.2.3-1.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/u/unbound-anchor-1.26.2-2.fc45.x86_64.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/u/unbound-anchor-1.26.3-1.fc45.x86_64.rpm
     repoid: updates
-    size: 42872
-    checksum: sha256:d27d9a1b19fe35eb3f5ca026ed3316914118cecf2ba5e2efda1a223f7c0f319a
+    size: 42269
+    checksum: sha256:d471538d79a8de2c8e21ef16bdbcfb6c266852169e93e39d0293bc7f850200cb
     name: unbound-anchor
-    evr: 1.26.2-2.fc45
-    sourcerpm: unbound-1.26.2-2.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/u/unbound-libs-1.26.2-2.fc45.x86_64.rpm
+    evr: 1.26.3-1.fc45
+    sourcerpm: unbound-1.26.3-1.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/u/unbound-libs-1.26.3-1.fc45.x86_64.rpm
     repoid: updates
-    size: 630069
-    checksum: sha256:99ffd7a834beba9ea139f333e78464254960d5500560a065ef6c00a18d7d4e49
+    size: 629711
+    checksum: sha256:75e1b277d720c795e8960dbbaf0a18106ba7ee2ec7e7dcb8f815535a18a98d15
     name: unbound-libs
-    evr: 1.26.2-2.fc45
-    sourcerpm: unbound-1.26.2-2.fc45.src.rpm
+    evr: 1.26.3-1.fc45
+    sourcerpm: unbound-1.26.3-1.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/v/virt-win-reg-1.57.5-1.fc45.noarch.rpm
     repoid: updates
     size: 33268
