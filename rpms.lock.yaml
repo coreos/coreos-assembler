@@ -2230,13 +2230,6 @@ arches:
     name: opencore-amr
     evr: 0.1.6-11.fc45
     sourcerpm: opencore-amr-0.1.6-11.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/o/openssl-4.0.3-1.fc45.x86_64.rpm
-    repoid: fedora
-    size: 1407885
-    checksum: sha256:cb48b06cba09eb5f3b21235c4f6169339a71beece2b4e4ec3b4fc8fcbfba9325
-    name: openssl
-    evr: 1:4.0.3-1.fc45
-    sourcerpm: openssl-4.0.3-1.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/o/opus-1.6-3.fc45.x86_64.rpm
     repoid: fedora
     size: 260720
@@ -4659,13 +4652,13 @@ arches:
     name: erlang-srpm-macros
     evr: 0.4.2-1.fc45
     sourcerpm: erlang-rpm-macros-0.4.2-1.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/e/expat-2.9.0-1.fc45.x86_64.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/e/expat-2.11.0-1.fc45.x86_64.rpm
     repoid: updates
-    size: 139468
-    checksum: sha256:8e94a14880241d9eff840418124dcee0f862bd18356c85a5212fea4abed93773
+    size: 149197
+    checksum: sha256:888a75230fa9e994ea189cf24162a9158f1f717a68e19b33412f59333711ae36
     name: expat
-    evr: 2.9.0-1.fc45
-    sourcerpm: expat-2.9.0-1.fc45.src.rpm
+    evr: 2.11.0-1.fc45
+    sourcerpm: expat-2.11.0-1.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/f/fontconfig-2.18.4-1.fc45.x86_64.rpm
     repoid: updates
     size: 394428
@@ -5478,48 +5471,48 @@ arches:
     name: mtools
     evr: 4.0.50-1.fc45
     sourcerpm: mtools-4.0.50-1.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/n/nspr-4.41.0-1.fc45.x86_64.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/n/nspr-4.41.0-2.fc45.x86_64.rpm
     repoid: updates
-    size: 148507
-    checksum: sha256:5094f60ac373ba41d55e48db0f3bdb05075cca58308070ad39c04deb035ea585
+    size: 148840
+    checksum: sha256:3c1615f014e3e4b3173d422760a05d224e3727bf8607e2ad891de0c185ba2fa4
     name: nspr
-    evr: 4.41.0-1.fc45
-    sourcerpm: nss-3.134.0-1.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/n/nss-3.134.0-1.fc45.x86_64.rpm
+    evr: 4.41.0-2.fc45
+    sourcerpm: nss-3.135.0-1.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/n/nss-3.135.0-1.fc45.x86_64.rpm
     repoid: updates
-    size: 789310
-    checksum: sha256:ac229ef64390539e02b9ad5ccba6449b92f97d1790dab4de6358b049ae661429
+    size: 788153
+    checksum: sha256:3615467f6ebfd9702e614ed906ec77f390fd1abd7c299ab2483c3f7f94ebee2f
     name: nss
-    evr: 3.134.0-1.fc45
-    sourcerpm: nss-3.134.0-1.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/n/nss-softokn-3.134.0-1.fc45.x86_64.rpm
+    evr: 3.135.0-1.fc45
+    sourcerpm: nss-3.135.0-1.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/n/nss-softokn-3.135.0-1.fc45.x86_64.rpm
     repoid: updates
-    size: 464547
-    checksum: sha256:ec57269900ab3f8827d58eab8a27bec0b0fd29175ad3cbeefcb2ee44cf8abc54
+    size: 464953
+    checksum: sha256:4598ecb02a695a319f698150a9d40bd471ef797602769c06b5f0b52c91da0535
     name: nss-softokn
-    evr: 3.134.0-1.fc45
-    sourcerpm: nss-3.134.0-1.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/n/nss-softokn-freebl-3.134.0-1.fc45.x86_64.rpm
+    evr: 3.135.0-1.fc45
+    sourcerpm: nss-3.135.0-1.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/n/nss-softokn-freebl-3.135.0-1.fc45.x86_64.rpm
     repoid: updates
-    size: 400305
-    checksum: sha256:bfb7038d4b43fc19603350e4713901e8b61498ec2d12ba72e23299aa5d453415
+    size: 400719
+    checksum: sha256:9d3b9e341604f484052e0837902193bdf2fa821a64df898f23842b04ade5cd0a
     name: nss-softokn-freebl
-    evr: 3.134.0-1.fc45
-    sourcerpm: nss-3.134.0-1.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/n/nss-sysinit-3.134.0-1.fc45.x86_64.rpm
+    evr: 3.135.0-1.fc45
+    sourcerpm: nss-3.135.0-1.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/n/nss-sysinit-3.135.0-1.fc45.x86_64.rpm
     repoid: updates
-    size: 21169
-    checksum: sha256:efe2a23c43688ca048b523686df07c54aa1012ad4b811e925fb6d37005e4d26a
+    size: 21560
+    checksum: sha256:b3a9bd258887de338742b9a11708bb41a5fed9c47b3b7bc9ccd4cdd88e424baa
     name: nss-sysinit
-    evr: 3.134.0-1.fc45
-    sourcerpm: nss-3.134.0-1.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/n/nss-util-3.134.0-1.fc45.x86_64.rpm
+    evr: 3.135.0-1.fc45
+    sourcerpm: nss-3.135.0-1.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/n/nss-util-3.135.0-1.fc45.x86_64.rpm
     repoid: updates
-    size: 93748
-    checksum: sha256:35a8d5f655bf44c3bdf991fa488359c46700dff08d70db8f1bd3d07c4e77ff04
+    size: 94153
+    checksum: sha256:889b70843983dad4d9e78778ffb5fa6c2b5ad7c85df45028b5d0a6d6a34332e3
     name: nss-util
-    evr: 3.134.0-1.fc45
-    sourcerpm: nss-3.134.0-1.fc45.src.rpm
+    evr: 3.135.0-1.fc45
+    sourcerpm: nss-3.135.0-1.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/n/nvidia-gpu-firmware-20261124-1.fc45.noarch.rpm
     repoid: updates
     size: 104085543
@@ -5562,6 +5555,13 @@ arches:
     name: openssh-clients
     evr: 10.6p1-1.fc45
     sourcerpm: openssh-10.6p1-1.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/o/openssl-4.0.4-1.fc45.x86_64.rpm
+    repoid: updates
+    size: 1411044
+    checksum: sha256:c3113f9875acea5e8468655672e21d71bb741563d8ea26057e6fdfc37eaebaab
+    name: openssl
+    evr: 1:4.0.4-1.fc45
+    sourcerpm: openssl-4.0.4-1.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/o/os-prober-1.81-13.fc45.x86_64.rpm
     repoid: updates
     size: 50968
