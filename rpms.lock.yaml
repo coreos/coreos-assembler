@@ -2293,13 +2293,6 @@ arches:
     name: parted
     evr: 3.7.13-1.fc45
     sourcerpm: parted-3.7.13-1.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/p/patch-2.8-6.fc45.x86_64.rpm
-    repoid: fedora
-    size: 117130
-    checksum: sha256:64bd5fa8135b2f810398bfc4a5e8459d359143ff84293600bc347815e93828bc
-    name: patch
-    evr: 2.8-6.fc45
-    sourcerpm: patch-2.8-6.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/p/pciutils-3.15.0-2.fc45.x86_64.rpm
     repoid: fedora
     size: 132384
@@ -3868,13 +3861,6 @@ arches:
     name: scrub
     evr: 2.6.1-13.fc45
     sourcerpm: scrub-2.6.1-13.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/s/sdl2-compat-2.32.74-1.fc45.x86_64.rpm
-    repoid: fedora
-    size: 144523
-    checksum: sha256:fbbc2f45bc3fe31b61049a5c2d3d2f2c83828474962417e09ad0b1840b2ac43a
-    name: sdl2-compat
-    evr: 2.32.74-1.fc45
-    sourcerpm: sdl2-compat-2.32.74-1.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/s/shadow-utils-subid-4.20.0-2.fc45.x86_64.rpm
     repoid: fedora
     size: 31977
@@ -4701,27 +4687,27 @@ arches:
     name: gdb-minimal
     evr: 18.1-1.fc45
     sourcerpm: gdb-18.1-1.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/g/gettext-envsubst-1.0-5.fc45.x86_64.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/g/gettext-envsubst-1.0-6.fc45.x86_64.rpm
     repoid: updates
-    size: 39482
-    checksum: sha256:e32295d21765c50300904c9041cb27839da47c7cd77c3e36c34f550dfabda506
+    size: 39692
+    checksum: sha256:f424398e142fa05dd0767442caff32e30b4f536224614893bc336650e743f72c
     name: gettext-envsubst
-    evr: 1.0-5.fc45
-    sourcerpm: gettext-1.0-5.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/g/gettext-libs-1.0-5.fc45.x86_64.rpm
+    evr: 1.0-6.fc45
+    sourcerpm: gettext-1.0-6.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/g/gettext-libs-1.0-6.fc45.x86_64.rpm
     repoid: updates
-    size: 848647
-    checksum: sha256:50aa8cbaad518cc782fcc0a8a3b8a291c7da32a52538c2ea6b2f696131769553
+    size: 849396
+    checksum: sha256:072974d985083e75c9a62d61728378b149c4be21968e175e88c9a1b04f1e63bb
     name: gettext-libs
-    evr: 1.0-5.fc45
-    sourcerpm: gettext-1.0-5.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/g/gettext-runtime-1.0-5.fc45.x86_64.rpm
+    evr: 1.0-6.fc45
+    sourcerpm: gettext-1.0-6.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/g/gettext-runtime-1.0-6.fc45.x86_64.rpm
     repoid: updates
-    size: 183703
-    checksum: sha256:39540a5315817b59de76b9035137786cf93e86c0f59a81a6ae77b01dfc75a49e
+    size: 184073
+    checksum: sha256:ac56dd49d1a69dfda9641f061ffaba63d4af309de0bd6fa90a49096a05d7d9c2
     name: gettext-runtime
-    evr: 1.0-5.fc45
-    sourcerpm: gettext-1.0-5.fc45.src.rpm
+    evr: 1.0-6.fc45
+    sourcerpm: gettext-1.0-6.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/g/git-2.56.1-1.fc45.x86_64.rpm
     repoid: updates
     size: 42152
@@ -5177,13 +5163,13 @@ arches:
     name: libkadm5
     evr: 1.22.3-1.fc45
     sourcerpm: krb5-1.22.3-1.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/l/liblerc-4.3.0-1.fc45.x86_64.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/l/liblerc-4.3.1-1.fc45.x86_64.rpm
     repoid: updates
-    size: 236360
-    checksum: sha256:2c4a608731f95f251aa6fb378547ae4fbef3ad4a437ba0148998eed96d80178b
+    size: 236818
+    checksum: sha256:9a24f9a7bbf95227a555adf87428b8de9347fd9bc484e58f7bae7c38f82cac2c
     name: liblerc
-    evr: 4.3.0-1.fc45
-    sourcerpm: liblerc-4.3.0-1.fc45.src.rpm
+    evr: 4.3.1-1.fc45
+    sourcerpm: liblerc-4.3.1-1.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/l/libluksmeta-11-1.fc45.x86_64.rpm
     repoid: updates
     size: 25604
@@ -5282,13 +5268,13 @@ arches:
     name: libswresample-free
     evr: 9.0.3-1.fc45
     sourcerpm: ffmpeg-9.0.3-1.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/l/libtextstyle-1.0-5.fc45.x86_64.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/l/libtextstyle-1.0-6.fc45.x86_64.rpm
     repoid: updates
-    size: 98594
-    checksum: sha256:a1b1976280677dad6f408c6d8016b2d3bbf2f03b490e3b262197615933d2fe57
+    size: 98784
+    checksum: sha256:8c479cadbd385b0a316e17d5844d597d74d9acf1aff636d65f29f6bceb13fd24
     name: libtextstyle
-    evr: 1.0-5.fc45
-    sourcerpm: gettext-1.0-5.fc45.src.rpm
+    evr: 1.0-6.fc45
+    sourcerpm: gettext-1.0-6.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/l/libtiff-4.7.2-3.fc45.x86_64.rpm
     repoid: updates
     size: 238988
@@ -5625,6 +5611,13 @@ arches:
     name: passt-selinux
     evr: 0^20261204.ga39d958-1.fc45
     sourcerpm: passt-0^20261204.ga39d958-1.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/p/patch-2.8.1-1.fc45.x86_64.rpm
+    repoid: updates
+    size: 117391
+    checksum: sha256:9c05f126a991154e452ccb01009287e14a7745004d75d718d12dc5075bb5c9c6
+    name: patch
+    evr: 2.8.1-1.fc45
+    sourcerpm: patch-2.8.1-1.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/p/perl-Git-2.56.1-1.fc45.noarch.rpm
     repoid: updates
     size: 38586
@@ -5730,13 +5723,13 @@ arches:
     name: pylint
     evr: 4.0.10-1.fc45
     sourcerpm: pylint-4.0.10-1.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/p/pyproject-srpm-macros-1.24.1-1.fc45.noarch.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/p/pyproject-srpm-macros-1.24.2-1.fc45.noarch.rpm
     repoid: updates
-    size: 15788
-    checksum: sha256:7bfea30f6f66794762c02a856f733ba674bae23a653a0d1c7b66080226c1d11c
+    size: 15912
+    checksum: sha256:0b2730179d09cb96864e5f7d68b1908cb743ac6acbfb3fbd07b4a6f9cd658fb2
     name: pyproject-srpm-macros
-    evr: 1.24.1-1.fc45
-    sourcerpm: pyproject-rpm-macros-1.24.1-1.fc45.src.rpm
+    evr: 1.24.2-1.fc45
+    sourcerpm: pyproject-rpm-macros-1.24.2-1.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/p/python-unversioned-command-3.15.2-1.fc45.noarch.rpm
     repoid: updates
     size: 10224
@@ -6514,6 +6507,13 @@ arches:
     name: SDL3
     evr: 3.4.22-1.fc45
     sourcerpm: SDL3-3.4.22-1.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/s/sdl2-compat-2.32.76-1.fc45.x86_64.rpm
+    repoid: updates
+    size: 144371
+    checksum: sha256:f83b414adefde705525bf4db76e163602dd8d2b69cabfc534d378ab2fec9ced9
+    name: sdl2-compat
+    evr: 2.32.76-1.fc45
+    sourcerpm: sdl2-compat-2.32.76-1.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/s/seabios-bin-1.17.0-17.fc45.noarch.rpm
     repoid: updates
     size: 138752
