@@ -5121,20 +5121,20 @@ arches:
     name: libpng
     evr: 2:1.6.59-1.fc45
     sourcerpm: libpng-1.6.59-1.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/l/librados2-21.2.0-1.fc45.x86_64.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/l/librados2-21.2.0-3.fc45.x86_64.rpm
     repoid: updates
-    size: 4439537
-    checksum: sha256:34face29511c3ae25357a6b990fda4e87109536c6c849ca89b8d05206276727a
+    size: 4438533
+    checksum: sha256:5de2f2bb9cd569e1d25433618109db3fdf5f5c3d776fdca5bd7de5d2c12b0da5
     name: librados2
-    evr: 2:21.2.0-1.fc45
-    sourcerpm: ceph-21.2.0-1.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/l/librbd1-21.2.0-1.fc45.x86_64.rpm
+    evr: 2:21.2.0-3.fc45
+    sourcerpm: ceph-21.2.0-3.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/l/librbd1-21.2.0-3.fc45.x86_64.rpm
     repoid: updates
-    size: 3353897
-    checksum: sha256:1af6926de2f36a3e8b5961f201076630329a2d2d40f8bb2fe9e5050d7d0c982d
+    size: 3355149
+    checksum: sha256:0f1d72693fdf12650f0580634dc3ed4b5ad6f7c7cf66587b5d565b1521c99f58
     name: librbd1
-    evr: 2:21.2.0-1.fc45
-    sourcerpm: ceph-21.2.0-1.fc45.src.rpm
+    evr: 2:21.2.0-3.fc45
+    sourcerpm: ceph-21.2.0-3.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/l/librsvg2-2.63.4-1.fc45.x86_64.rpm
     repoid: updates
     size: 1979909
