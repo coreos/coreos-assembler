@@ -151,20 +151,6 @@ arches:
     name: binutils
     evr: 2.47-1.fc45
     sourcerpm: binutils-2.47-1.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/b/bootupd-0.3.2-1.fc45.x86_64.rpm
-    repoid: fedora
-    size: 1328020
-    checksum: sha256:6b2e927186681896cef945f8662dde5340945e90b26ae11fd82302177e8cf261
-    name: bootupd
-    evr: 0.3.2-1.fc45
-    sourcerpm: rust-bootupd-0.3.2-1.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/b/brlapi-0.8.8-9.fc45.x86_64.rpm
-    repoid: fedora
-    size: 203065
-    checksum: sha256:b023d8f04bec6281cdd3ade78b5cf87106a7848b1dc7a92fddb720973c4a25ad
-    name: brlapi
-    evr: 0.8.8-9.fc45
-    sourcerpm: brltty-6.9.1-9.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/b/bsdtar-3.8.9-2.fc45.x86_64.rpm
     repoid: fedora
     size: 67450
@@ -802,13 +788,6 @@ arches:
     name: hiredis
     evr: 1.2.0-10.fc45
     sourcerpm: hiredis-1.2.0-10.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/h/hivex-libs-1.3.24-23.fc45.x86_64.rpm
-    repoid: fedora
-    size: 46040
-    checksum: sha256:d60c51de4974b6397d7b17994492bd27e4e3a642f53e2727b6b0beec3961381a
-    name: hivex-libs
-    evr: 1.3.24-23.fc45
-    sourcerpm: hivex-1.3.24-23.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/i/igvm-libs-0.4.0-11.fc45.x86_64.rpm
     repoid: fedora
     size: 235348
@@ -2006,55 +1985,6 @@ arches:
     name: mpg123-libs
     evr: 1.33.6-3.fc45
     sourcerpm: mpg123-1.33.6-3.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/n/nbdkit-1.48.1-2.fc45.x86_64.rpm
-    repoid: fedora
-    size: 15429
-    checksum: sha256:eebf0d7ea1d11a1b1cb1621178331e53e585a3ebd4007689027735b871e463a2
-    name: nbdkit
-    evr: 1.48.1-2.fc45
-    sourcerpm: nbdkit-1.48.1-2.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/n/nbdkit-basic-filters-1.48.1-2.fc45.x86_64.rpm
-    repoid: fedora
-    size: 415010
-    checksum: sha256:107e0ec4ee1ca0da64934e3dfb32292b9a4b8db9443af16a9925106980e72200
-    name: nbdkit-basic-filters
-    evr: 1.48.1-2.fc45
-    sourcerpm: nbdkit-1.48.1-2.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/n/nbdkit-basic-plugins-1.48.1-2.fc45.x86_64.rpm
-    repoid: fedora
-    size: 222291
-    checksum: sha256:b3c7fceb049304db9db0261683a456ecc68020c179dfe0130df6d28a588f9e4f
-    name: nbdkit-basic-plugins
-    evr: 1.48.1-2.fc45
-    sourcerpm: nbdkit-1.48.1-2.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/n/nbdkit-curl-plugin-1.48.1-2.fc45.x86_64.rpm
-    repoid: fedora
-    size: 47345
-    checksum: sha256:fb4b63f6024326febd3f320bc3b7444c25f1f9a6583805a36e4889cfce8cddf1
-    name: nbdkit-curl-plugin
-    evr: 1.48.1-2.fc45
-    sourcerpm: nbdkit-1.48.1-2.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/n/nbdkit-selinux-1.48.1-2.fc45.noarch.rpm
-    repoid: fedora
-    size: 30551
-    checksum: sha256:d1148fd615135ae5a99555fef98ecef587e3fba43145483c0632fefc11bd5ef9
-    name: nbdkit-selinux
-    evr: 1.48.1-2.fc45
-    sourcerpm: nbdkit-1.48.1-2.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/n/nbdkit-server-1.48.1-2.fc45.x86_64.rpm
-    repoid: fedora
-    size: 150399
-    checksum: sha256:08232971953782077a7b4c84c7b54487232e52a48df30036112731a9927e81d6
-    name: nbdkit-server
-    evr: 1.48.1-2.fc45
-    sourcerpm: nbdkit-1.48.1-2.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/n/nbdkit-ssh-plugin-1.48.1-2.fc45.x86_64.rpm
-    repoid: fedora
-    size: 37195
-    checksum: sha256:7234582d6dbfd5794081c7a406e6adbc22a6330112e1a4841af44b98efa7e152
-    name: nbdkit-ssh-plugin
-    evr: 1.48.1-2.fc45
-    sourcerpm: nbdkit-1.48.1-2.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/n/ncurses-6.6-3.fc45.x86_64.rpm
     repoid: fedora
     size: 441236
@@ -2279,13 +2209,6 @@ arches:
     name: pciutils-libs
     evr: 3.15.0-2.fc45
     sourcerpm: pciutils-3.15.0-2.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/p/perl-AutoLoader-5.74-527.fc45.noarch.rpm
-    repoid: fedora
-    size: 21437
-    checksum: sha256:f9bca2ebc10c6178c714b98a7ef1e05017d096486dad5d84f0252a5fff329b5b
-    name: perl-AutoLoader
-    evr: 5.74-527.fc45
-    sourcerpm: perl-5.44.0-527.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/p/perl-B-1.92-527.fc45.x86_64.rpm
     repoid: fedora
     size: 186134
@@ -2503,13 +2426,6 @@ arches:
     name: perl-NDBM_File
     evr: 1.18-527.fc45
     sourcerpm: perl-5.44.0-527.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/p/perl-Net-SSLeay-1.96-5.fc45.x86_64.rpm
-    repoid: fedora
-    size: 387229
-    checksum: sha256:3684ab8ae75699ca84253e2f07b9e11f306d7e11d210dcd5598fca0d32da5095
-    name: perl-Net-SSLeay
-    evr: 1.96-5.fc45
-    sourcerpm: perl-Net-SSLeay-1.96-5.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/p/perl-POSIX-2.26-527.fc45.x86_64.rpm
     repoid: fedora
     size: 98941
@@ -2664,13 +2580,6 @@ arches:
     name: perl-constant
     evr: 1.33-528.fc45
     sourcerpm: perl-constant-1.33-528.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/p/perl-hivex-1.3.24-23.fc45.x86_64.rpm
-    repoid: fedora
-    size: 47733
-    checksum: sha256:958d100e645520f366ca9c3ac9dde2ddb0d92baa02ff07c8923b0d27f2546717
-    name: perl-hivex
-    evr: 1.3.24-23.fc45
-    sourcerpm: hivex-1.3.24-23.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/p/perl-if-0.61.000-527.fc45.noarch.rpm
     repoid: fedora
     size: 14012
@@ -3868,13 +3777,6 @@ arches:
     name: squashfs-tools
     evr: 4.7.4-2.fc45
     sourcerpm: squashfs-tools-4.7.4-2.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/s/supermin-5.3.5-12.fc45.x86_64.rpm
-    repoid: fedora
-    size: 766472
-    checksum: sha256:dfb4cbffa639d3b8b70f906d7c2ea06a33dba88d0c73e5c4cb5995477ff17aab
-    name: supermin
-    evr: 5.3.5-12.fc45
-    sourcerpm: supermin-5.3.5-12.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/s/svt-av1-libs-3.1.2-3.fc45.x86_64.rpm
     repoid: fedora
     size: 2119746
@@ -4232,6 +4134,13 @@ arches:
     name: bootc
     evr: 1.17.1-1.fc45
     sourcerpm: bootc-1.17.1-1.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/b/bootupd-0.4.1-1.fc45.x86_64.rpm
+    repoid: updates
+    size: 1457004
+    checksum: sha256:cd954a2543b07aae648d62715d56f99cb721219b19606f123156a1a3d312a224
+    name: bootupd
+    evr: 0.4.1-1.fc45
+    sourcerpm: rust-bootupd-0.4.1-1.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/b/brcmfmac-firmware-20261124-1.fc45.noarch.rpm
     repoid: updates
     size: 10046221
@@ -4239,6 +4148,13 @@ arches:
     name: brcmfmac-firmware
     evr: 20261124-1.fc45
     sourcerpm: linux-firmware-20261124-1.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/b/brlapi-0.8.8-10.fc45.x86_64.rpm
+    repoid: updates
+    size: 203113
+    checksum: sha256:dd53e10d29e544e1bdec21fa6980f30ec861cc1062b2fed2efe7dcc5b4763115
+    name: brlapi
+    evr: 0.8.8-10.fc45
+    sourcerpm: brltty-6.9.1-10.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/b/bubblewrap-0.13.1-1.fc45.x86_64.rpm
     repoid: updates
     size: 69449
@@ -4358,13 +4274,13 @@ arches:
     name: criu-libs
     evr: 4.3.1-1.fc45
     sourcerpm: criu-4.3.1-1.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/c/crun-1.31-1.fc45.x86_64.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/c/crun-1.32-1.fc45.x86_64.rpm
     repoid: updates
-    size: 323478
-    checksum: sha256:1e88cb4cbb00f546dba9dd1a42eaf814c552955f7eb70a3885e3356b092931b2
+    size: 340164
+    checksum: sha256:7e981f27fdbcb629f6b4901e990646bd646397dbca9c198302a7d11ed8da70b1
     name: crun
-    evr: 1.31-1.fc45
-    sourcerpm: crun-1.31-1.fc45.src.rpm
+    evr: 1.32-1.fc45
+    sourcerpm: crun-1.32-1.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/c/cryptsetup-2.8.9-1.fc45.x86_64.rpm
     repoid: updates
     size: 375089
@@ -4708,55 +4624,55 @@ arches:
     name: gpgme
     evr: 2.3.1-1.fc45
     sourcerpm: gpgme-2.3.1-1.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/g/grub2-common-2.12-83.fc45.noarch.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/g/grub2-common-2.12-84.fc45.noarch.rpm
     repoid: updates
-    size: 1039830
-    checksum: sha256:f8c4ca4e82868988fa44f532f4e3fb3e8fe4cf14da8b2524085e14f31e9748de
+    size: 1050045
+    checksum: sha256:9e49b81cb4133eb95b7735be0df00a8185481f22aa2656ea3be30242dc431736
     name: grub2-common
-    evr: 1:2.12-83.fc45
-    sourcerpm: grub2-2.12-83.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/g/grub2-efi-x64-2.12-83.fc45.x86_64.rpm
+    evr: 1:2.12-84.fc45
+    sourcerpm: grub2-2.12-84.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/g/grub2-efi-x64-2.12-84.fc45.x86_64.rpm
     repoid: updates
-    size: 2216343
-    checksum: sha256:190badba747947a2e2428f835abf7d85f51cdd776e9b6c00124dee2d7649a198
+    size: 2226484
+    checksum: sha256:d2c96cf86d39ed0c8eb041bea2bd7c0373a1bc420784486120c94127c1c65a87
     name: grub2-efi-x64
-    evr: 1:2.12-83.fc45
-    sourcerpm: grub2-2.12-83.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/g/grub2-pc-2.12-83.fc45.x86_64.rpm
+    evr: 1:2.12-84.fc45
+    sourcerpm: grub2-2.12-84.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/g/grub2-pc-2.12-84.fc45.x86_64.rpm
     repoid: updates
-    size: 9673
-    checksum: sha256:6015a575447711f18a03fd692b96a0f831dde206ceaf4d414bd46448b339f264
+    size: 18987
+    checksum: sha256:f47577b2651fa652e2793d564dd288935e7e9e31a691de376b3d7f73ff740d5e
     name: grub2-pc
-    evr: 1:2.12-83.fc45
-    sourcerpm: grub2-2.12-83.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/g/grub2-pc-modules-2.12-83.fc45.noarch.rpm
+    evr: 1:2.12-84.fc45
+    sourcerpm: grub2-2.12-84.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/g/grub2-pc-modules-2.12-84.fc45.noarch.rpm
     repoid: updates
-    size: 1153767
-    checksum: sha256:677e946e41f31b404c2e48338d68e37c59b43f762841eb4bfdf8e03b8e7d9ebe
+    size: 1164488
+    checksum: sha256:32598770c889fc415a09ae374f773263dda68138ac14b0e4e34466cc1bd9e1b4
     name: grub2-pc-modules
-    evr: 1:2.12-83.fc45
-    sourcerpm: grub2-2.12-83.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/g/grub2-tools-2.12-83.fc45.x86_64.rpm
+    evr: 1:2.12-84.fc45
+    sourcerpm: grub2-2.12-84.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/g/grub2-tools-2.12-84.fc45.x86_64.rpm
     repoid: updates
-    size: 1923612
-    checksum: sha256:9306098def6c228c0fb4dcc735b29e1e9f221bb9e6cbac665c975fdf003d2105
+    size: 1935624
+    checksum: sha256:e8598213cbe141981cbe6599716c836ac7b5cf131fcb6826a6cafe13e8f5eb2f
     name: grub2-tools
-    evr: 1:2.12-83.fc45
-    sourcerpm: grub2-2.12-83.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/g/grub2-tools-extra-2.12-83.fc45.x86_64.rpm
+    evr: 1:2.12-84.fc45
+    sourcerpm: grub2-2.12-84.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/g/grub2-tools-extra-2.12-84.fc45.x86_64.rpm
     repoid: updates
-    size: 869803
-    checksum: sha256:3de002e7756e36bb5521cad34e969402a40a16b65d6adf900b77c2de72b1eb93
+    size: 881103
+    checksum: sha256:cb24fc70c7dfec282dcb99a0f79274552df698db0754cc7577ac7a8ac3d93e09
     name: grub2-tools-extra
-    evr: 1:2.12-83.fc45
-    sourcerpm: grub2-2.12-83.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/g/grub2-tools-minimal-2.12-83.fc45.x86_64.rpm
+    evr: 1:2.12-84.fc45
+    sourcerpm: grub2-2.12-84.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/g/grub2-tools-minimal-2.12-84.fc45.x86_64.rpm
     repoid: updates
-    size: 706969
-    checksum: sha256:1e913988e1f2f061995322ccb122a6814751f97be231bb0285a6359214fad64b
+    size: 718980
+    checksum: sha256:ec5c5479fec4ec23262dd852de5ab152fd6c455703b93d5e149d910d827b2acd
     name: grub2-tools-minimal
-    evr: 1:2.12-83.fc45
-    sourcerpm: grub2-2.12-83.fc45.src.rpm
+    evr: 1:2.12-84.fc45
+    sourcerpm: grub2-2.12-84.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/g/gstreamer1-1.28.10-1.fc45.x86_64.rpm
     repoid: updates
     size: 1783424
@@ -4785,13 +4701,13 @@ arches:
     name: gtk3
     evr: 3.24.52-7.fc45
     sourcerpm: gtk3-3.24.52-7.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/g/guestfs-tools-1.57.7-1.fc45.x86_64.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/g/guestfs-tools-1.57.7-2.fc45.x86_64.rpm
     repoid: updates
-    size: 4940186
-    checksum: sha256:462e0772999817e2ce6bcc0dfc7735bdb7367bde9377611f9449415b14c1a09c
+    size: 4945324
+    checksum: sha256:7a94837e24da3607e54f73aae7074832cf6daad19e9b60921c2b9f6cf9592a4f
     name: guestfs-tools
-    evr: 1.57.7-1.fc45
-    sourcerpm: guestfs-tools-1.57.7-1.fc45.src.rpm
+    evr: 1.57.7-2.fc45
+    sourcerpm: guestfs-tools-1.57.7-2.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/h/harfbuzz-15.0.0-2.fc45.x86_64.rpm
     repoid: updates
     size: 1406248
@@ -4799,6 +4715,13 @@ arches:
     name: harfbuzz
     evr: 15.0.0-2.fc45
     sourcerpm: harfbuzz-15.0.0-2.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/h/hivex-libs-1.3.24-26.fc45.x86_64.rpm
+    repoid: updates
+    size: 46586
+    checksum: sha256:632766262a78b04396c7609fa25164ac66b1de2a49614b78e22b952de869d866
+    name: hivex-libs
+    evr: 1.3.24-26.fc45
+    sourcerpm: hivex-1.3.24-26.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/h/hwdata-0.414-1.fc45.noarch.rpm
     repoid: updates
     size: 1810273
@@ -4855,13 +4778,13 @@ arches:
     name: ipxe-roms-qemu
     evr: 1:2.0.0^20260614git13a83f4-6.fc45
     sourcerpm: ipxe-2.0.0^20260614git13a83f4-6.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/k/kernel-core-7.3.9-300.fc45.x86_64.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/k/kernel-core-7.3.10-300.fc45.x86_64.rpm
     repoid: updates
-    size: 22199325
-    checksum: sha256:b69283c26ed2af34c9d08ab478311a5127a2c97978ee7e4b3d6fbf179faa2505
+    size: 22220693
+    checksum: sha256:fbd4d67bf6ea044f4f92e0c0746bceafdd150b782cdb82be988bc3b9e47e9863
     name: kernel-core
-    evr: 7.3.9-300.fc45
-    sourcerpm: kernel-7.3.9-300.fc45.src.rpm
+    evr: 7.3.10-300.fc45
+    sourcerpm: kernel-7.3.10-300.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/k/kernel-headers-7.3.3-300.fc45.x86_64.rpm
     repoid: updates
     size: 1849238
@@ -4869,20 +4792,20 @@ arches:
     name: kernel-headers
     evr: 7.3.3-300.fc45
     sourcerpm: kernel-headers-7.3.3-300.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/k/kernel-modules-7.3.9-300.fc45.x86_64.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/k/kernel-modules-7.3.10-300.fc45.x86_64.rpm
     repoid: updates
-    size: 86374641
-    checksum: sha256:76a66a7f6fc8fc1a6ec95d4f5593b1459307c23bfdbe1dfe4353665e20af9c5c
+    size: 86399901
+    checksum: sha256:b9d33c59987b97267b53cf712be59a3a322dc802b38f6f3e956ebe79a977c010
     name: kernel-modules
-    evr: 7.3.9-300.fc45
-    sourcerpm: kernel-7.3.9-300.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/k/kernel-modules-core-7.3.9-300.fc45.x86_64.rpm
+    evr: 7.3.10-300.fc45
+    sourcerpm: kernel-7.3.10-300.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/k/kernel-modules-core-7.3.10-300.fc45.x86_64.rpm
     repoid: updates
-    size: 56664493
-    checksum: sha256:1a6855cfbba1ae5e8d7e930e62bc507d4597f9cfce9291ca08a75f447cde9dbf
+    size: 56675705
+    checksum: sha256:4046a6402cf6bff5bd8535d68ac5225509f93bfd4c45152c9e511355ccc056a2
     name: kernel-modules-core
-    evr: 7.3.9-300.fc45
-    sourcerpm: kernel-7.3.9-300.fc45.src.rpm
+    evr: 7.3.10-300.fc45
+    sourcerpm: kernel-7.3.10-300.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/k/krb5-pkinit-1.22.3-1.fc45.x86_64.rpm
     repoid: updates
     size: 66089
@@ -5009,27 +4932,27 @@ arches:
     name: libgsf
     evr: 1.14.61-2.fc45
     sourcerpm: libgsf-1.14.61-2.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/l/libguestfs-1.61.7-1.fc45.x86_64.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/l/libguestfs-1.61.7-2.fc45.x86_64.rpm
     repoid: updates
-    size: 1279205
-    checksum: sha256:089f41ed78b252e7a06fe61a40e4d86883fd7636fce30864fddbe444ee4a7a42
+    size: 1279238
+    checksum: sha256:36aba8fe0ba6dbe53b52ae5b5b935165eaa90d39edac9b690ad949cde9f02ede
     name: libguestfs
-    evr: 1:1.61.7-1.fc45
-    sourcerpm: libguestfs-1.61.7-1.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/l/libguestfs-appliance-1.61.7-1.fc45.x86_64.rpm
+    evr: 1:1.61.7-2.fc45
+    sourcerpm: libguestfs-1.61.7-2.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/l/libguestfs-appliance-1.61.7-2.fc45.x86_64.rpm
     repoid: updates
-    size: 3485698
-    checksum: sha256:b1581b12f3e739e7adb3bb078d120c13ffd544a7b3ec5cc08e2bc1a91535ac76
+    size: 3489893
+    checksum: sha256:09a7420fc0829d444b7bf997a7a1ac13f176665cfd37993b6d00f41e3ff78509
     name: libguestfs-appliance
-    evr: 1:1.61.7-1.fc45
-    sourcerpm: libguestfs-1.61.7-1.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/l/libguestfs-xfs-1.61.7-1.fc45.x86_64.rpm
+    evr: 1:1.61.7-2.fc45
+    sourcerpm: libguestfs-1.61.7-2.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/l/libguestfs-xfs-1.61.7-2.fc45.x86_64.rpm
     repoid: updates
-    size: 14948
-    checksum: sha256:7628c97ecc6f15e7b08d50a1b56c2eeae3937eb3fc93a42b8b5920ce8a15e0dc
+    size: 15026
+    checksum: sha256:69b68f4fe115254e3e337c5588542d1f8e3c0b9ba577a02ee8c3a3cbd9319c5f
     name: libguestfs-xfs
-    evr: 1:1.61.7-1.fc45
-    sourcerpm: libguestfs-1.61.7-1.fc45.src.rpm
+    evr: 1:1.61.7-2.fc45
+    sourcerpm: libguestfs-1.61.7-2.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/l/libheif-1.23.7-1.fc45.x86_64.rpm
     repoid: updates
     size: 892216
@@ -5093,13 +5016,13 @@ arches:
     name: libmd
     evr: 1.3.0-1.fc45
     sourcerpm: libmd-1.3.0-1.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/l/libnbd-1.25.9-1.fc45.x86_64.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/l/libnbd-1.25.9-2.fc45.x86_64.rpm
     repoid: updates
-    size: 201000
-    checksum: sha256:9c2bdcbc378be986ae8019941b8b9abcb247e3f67967320d94227f9d9d26d7ae
+    size: 201485
+    checksum: sha256:3aaf29f6483796511e97801bd84e77051c997a038adb4fb2290f7447df0423b9
     name: libnbd
-    evr: 1.25.9-1.fc45
-    sourcerpm: libnbd-1.25.9-1.fc45.src.rpm
+    evr: 1.25.9-2.fc45
+    sourcerpm: libnbd-1.25.9-2.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/l/libnotify-0.8.9-1.fc45.x86_64.rpm
     repoid: updates
     size: 58079
@@ -5282,20 +5205,20 @@ arches:
     name: llhttp
     evr: 9.4.4-1.fc45
     sourcerpm: llhttp-9.4.4-1.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/l/llvm-filesystem-23.1.6-1.fc45.x86_64.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/l/llvm-filesystem-23.1.8-2.fc45.x86_64.rpm
     repoid: updates
-    size: 7655
-    checksum: sha256:dcc69f945687162ba86e35b6cc604be01a3810b6a1b93d2d8cdac146e971ab33
+    size: 15457
+    checksum: sha256:bcbad7bd3bf7616da35015338600a8e2e0e107fdf52c31cfb6ca330b589ad185
     name: llvm-filesystem
-    evr: 23.1.6-1.fc45
-    sourcerpm: llvm-23.1.6-1.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/l/llvm-libs-23.1.6-1.fc45.x86_64.rpm
+    evr: 23.1.8-2.fc45
+    sourcerpm: llvm-23.1.8-2.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/l/llvm-libs-23.1.8-2.fc45.x86_64.rpm
     repoid: updates
-    size: 37942951
-    checksum: sha256:5c708ade32ae40269fa4f02e5d42fa580afeb75c9e00d2e343a8c1181472922e
+    size: 37964569
+    checksum: sha256:eaea0fd6fd295cfa4850f3c78cd3db8297149ff08b5d2083c03e1e1c3a93b746
     name: llvm-libs
-    evr: 23.1.6-1.fc45
-    sourcerpm: llvm-23.1.6-1.fc45.src.rpm
+    evr: 23.1.8-2.fc45
+    sourcerpm: llvm-23.1.8-2.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/l/luksmeta-11-1.fc45.x86_64.rpm
     repoid: updates
     size: 21242
@@ -5366,6 +5289,55 @@ arches:
     name: mtools
     evr: 4.0.50-1.fc45
     sourcerpm: mtools-4.0.50-1.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/n/nbdkit-1.48.1-3.fc45.x86_64.rpm
+    repoid: updates
+    size: 14917
+    checksum: sha256:4c6650f8d0adff4b9dfd3432ba004020d16ae882756819ea05150e87af7a9b7a
+    name: nbdkit
+    evr: 1.48.1-3.fc45
+    sourcerpm: nbdkit-1.48.1-3.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/n/nbdkit-basic-filters-1.48.1-3.fc45.x86_64.rpm
+    repoid: updates
+    size: 414214
+    checksum: sha256:77693652360e429ae60d40c750fb33fb7bbedde287b65b651f668a990d259907
+    name: nbdkit-basic-filters
+    evr: 1.48.1-3.fc45
+    sourcerpm: nbdkit-1.48.1-3.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/n/nbdkit-basic-plugins-1.48.1-3.fc45.x86_64.rpm
+    repoid: updates
+    size: 221911
+    checksum: sha256:87d903f231703f4326c3552af79c4b634c0ffd3e5a6104d0519cfa825f41f979
+    name: nbdkit-basic-plugins
+    evr: 1.48.1-3.fc45
+    sourcerpm: nbdkit-1.48.1-3.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/n/nbdkit-curl-plugin-1.48.1-3.fc45.x86_64.rpm
+    repoid: updates
+    size: 46947
+    checksum: sha256:3299ddffe0ed1df75a567557d9200c93ee6320f37f53813d77461cbcffa9eab6
+    name: nbdkit-curl-plugin
+    evr: 1.48.1-3.fc45
+    sourcerpm: nbdkit-1.48.1-3.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/n/nbdkit-selinux-1.48.1-3.fc45.noarch.rpm
+    repoid: updates
+    size: 30042
+    checksum: sha256:a6b34f50800f850017abf1328300cdf95cfd08d4ff1fddf500c4641414048388
+    name: nbdkit-selinux
+    evr: 1.48.1-3.fc45
+    sourcerpm: nbdkit-1.48.1-3.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/n/nbdkit-server-1.48.1-3.fc45.x86_64.rpm
+    repoid: updates
+    size: 150052
+    checksum: sha256:8fafead15cb8a7fc2057e027c6b6929df0d454292424407a6304b914de6628ef
+    name: nbdkit-server
+    evr: 1.48.1-3.fc45
+    sourcerpm: nbdkit-1.48.1-3.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/n/nbdkit-ssh-plugin-1.48.1-3.fc45.x86_64.rpm
+    repoid: updates
+    size: 36797
+    checksum: sha256:1f481db054a21506a5db8d2353cad20107adeb7ea7da0385c45ee091d92f13ca
+    name: nbdkit-ssh-plugin
+    evr: 1.48.1-3.fc45
+    sourcerpm: nbdkit-1.48.1-3.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/n/ndctl-libs-86-1.fc45.x86_64.rpm
     repoid: updates
     size: 93168
@@ -5562,13 +5534,20 @@ arches:
     name: perl-Git
     evr: 2.56.1-1.fc45
     sourcerpm: git-2.56.1-1.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/p/perl-Sys-Guestfs-1.61.7-1.fc45.x86_64.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/p/perl-Net-SSLeay-2.00-1.fc45.x86_64.rpm
     repoid: updates
-    size: 290196
-    checksum: sha256:18508d5baf81de73d1651910ffc1501110759af8d26e216a729e6eb3f56df603
+    size: 363625
+    checksum: sha256:03441577c0ebed254a2477e125e60396c4cfb069a50704d3e61ac6c298af56ff
+    name: perl-Net-SSLeay
+    evr: 2.00-1.fc45
+    sourcerpm: perl-Net-SSLeay-2.00-1.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/p/perl-Sys-Guestfs-1.61.7-2.fc45.x86_64.rpm
+    repoid: updates
+    size: 290320
+    checksum: sha256:aa3b15723d7d8da679ca1e965a7c74f598990d5964dcfd929b7c8f4d7106f507
     name: perl-Sys-Guestfs
-    evr: 1:1.61.7-1.fc45
-    sourcerpm: libguestfs-1.61.7-1.fc45.src.rpm
+    evr: 1:1.61.7-2.fc45
+    sourcerpm: libguestfs-1.61.7-2.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/p/perl-URI-5.40-1.fc45.noarch.rpm
     repoid: updates
     size: 155546
@@ -5576,6 +5555,13 @@ arches:
     name: perl-URI
     evr: 5.40-1.fc45
     sourcerpm: perl-URI-5.40-1.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/p/perl-hivex-1.3.24-26.fc45.x86_64.rpm
+    repoid: updates
+    size: 48012
+    checksum: sha256:9226acf537c2ae589931235aaafcb65c994bfc65a909e5266470a415d18d591d
+    name: perl-hivex
+    evr: 1.3.24-26.fc45
+    sourcerpm: hivex-1.3.24-26.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/p/perl-libnet-3.18-1.fc45.noarch.rpm
     repoid: updates
     size: 133825
@@ -6479,20 +6465,20 @@ arches:
     name: seavgabios-bin
     evr: 1.17.0-17.fc45
     sourcerpm: seabios-1.17.0-17.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/s/selinux-policy-45.33-1.fc45.noarch.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/s/selinux-policy-45.34-1.fc45.noarch.rpm
     repoid: updates
-    size: 49267
-    checksum: sha256:1b8c4e89c7294e90a15f726d0c7ff544aebc0a104fe1f3a425888610853e7974
+    size: 49713
+    checksum: sha256:e2e28c63845126de8921801ec629a15c6536526edeed52871f99698adb624d28
     name: selinux-policy
-    evr: 45.33-1.fc45
-    sourcerpm: selinux-policy-45.33-1.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/s/selinux-policy-targeted-45.33-1.fc45.noarch.rpm
+    evr: 45.34-1.fc45
+    sourcerpm: selinux-policy-45.34-1.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/s/selinux-policy-targeted-45.34-1.fc45.noarch.rpm
     repoid: updates
-    size: 7166760
-    checksum: sha256:26e463d45365ab3d18025d38532309bb36eebe3904276c260bad9a43ce83abcc
+    size: 7168171
+    checksum: sha256:db1ad7ec86ed0018fc5c19e8b010b149a2143f9d66b81f347fcc233b15b67765
     name: selinux-policy-targeted
-    evr: 45.33-1.fc45
-    sourcerpm: selinux-policy-45.33-1.fc45.src.rpm
+    evr: 45.34-1.fc45
+    sourcerpm: selinux-policy-45.34-1.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/s/shadow-utils-subid-4.20.5-1.fc45.x86_64.rpm
     repoid: updates
     size: 31602
@@ -6521,6 +6507,13 @@ arches:
     name: strace
     evr: 7.3-1.fc45
     sourcerpm: strace-7.3-1.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/s/supermin-5.3.5-14.fc45.x86_64.rpm
+    repoid: updates
+    size: 767529
+    checksum: sha256:04253f211dc8447f222b952c48903d6690f522a51097698a72cd0625fed33daa
+    name: supermin
+    evr: 5.3.5-14.fc45
+    sourcerpm: supermin-5.3.5-14.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/s/systemd-262.2-1.fc45.x86_64.rpm
     repoid: updates
     size: 4925039
@@ -6640,13 +6633,13 @@ arches:
     name: upower-libs
     evr: 1.91.6-1.fc45
     sourcerpm: upower-1.91.6-1.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/v/virt-win-reg-1.57.7-1.fc45.noarch.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/v/virt-win-reg-1.57.7-2.fc45.noarch.rpm
     repoid: updates
-    size: 33479
-    checksum: sha256:d36eb145c61733d6d75f04f0c2359b0eaec7e12d9bd654901d761c0386ba966d
+    size: 33563
+    checksum: sha256:339c60ba6dbee43c113d9432c5fb888999697399bac2f4b8fee1373260ed4313
     name: virt-win-reg
-    evr: 1.57.7-1.fc45
-    sourcerpm: guestfs-tools-1.57.7-1.fc45.src.rpm
+    evr: 1.57.7-2.fc45
+    sourcerpm: guestfs-tools-1.57.7-2.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/v/virtiofsd-1.15.0-1.fc45.x86_64.rpm
     repoid: updates
     size: 1001743
@@ -6717,20 +6710,20 @@ arches:
     name: xdg-desktop-portal
     evr: 1.22.2-1.fc45
     sourcerpm: xdg-desktop-portal-1.22.2-1.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/x/xen-libs-4.21.3-2.fc45.x86_64.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/x/xen-libs-4.21.3-3.fc45.x86_64.rpm
     repoid: updates
-    size: 692007
-    checksum: sha256:241f80d50b04e6c604aefc297b104f0a659ecc1f0e5dd50e7cfb7fb8c1748b64
+    size: 692078
+    checksum: sha256:130f233464abf9274a8d10a09ebd806f9f3d03d6e715e5693fa89251ac7a3d7c
     name: xen-libs
-    evr: 4.21.3-2.fc45
-    sourcerpm: xen-4.21.3-2.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/x/xen-licenses-4.21.3-2.fc45.x86_64.rpm
+    evr: 4.21.3-3.fc45
+    sourcerpm: xen-4.21.3-3.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/x/xen-licenses-4.21.3-3.fc45.x86_64.rpm
     repoid: updates
-    size: 47151
-    checksum: sha256:6b09d969575e498e6001e8067d78b3e155b02301cbf7f528004c62aff0c42e04
+    size: 47106
+    checksum: sha256:e04e5c59104aee27d64184f98049f8fae751ff308921945ade6cb2ac25568eb7
     name: xen-licenses
-    evr: 4.21.3-2.fc45
-    sourcerpm: xen-4.21.3-2.fc45.src.rpm
+    evr: 4.21.3-3.fc45
+    sourcerpm: xen-4.21.3-3.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/x/xfsprogs-7.1.1-1.fc45.1.x86_64.rpm
     repoid: updates
     size: 1415295
