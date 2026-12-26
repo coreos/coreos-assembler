@@ -2118,20 +2118,6 @@ arches:
     name: osinfo-db-tools
     evr: 1.12.0-10.fc45
     sourcerpm: osinfo-db-tools-1.12.0-10.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/o/ostree-2026.4-1.fc45.x86_64.rpm
-    repoid: fedora
-    size: 297259
-    checksum: sha256:793dd57956ffc7a4398fd105806e1719642dee3251207443af4a4b65a8736ffd
-    name: ostree
-    evr: 2026.4-1.fc45
-    sourcerpm: ostree-2026.4-1.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/o/ostree-libs-2026.4-1.fc45.x86_64.rpm
-    repoid: fedora
-    size: 500140
-    checksum: sha256:535e1dbfed67e07ad638d726510cb0ed2d90bdf0e374bb107807e203df9c5706
-    name: ostree-libs
-    evr: 2026.4-1.fc45
-    sourcerpm: ostree-2026.4-1.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/p/package-notes-srpm-macros-0.20-2.fc45.noarch.rpm
     repoid: fedora
     size: 10750
@@ -5492,6 +5478,20 @@ arches:
     name: osbuild-tools
     evr: 198-1.fc45
     sourcerpm: osbuild-198-1.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/o/ostree-2026.8-1.fc45.x86_64.rpm
+    repoid: updates
+    size: 298056
+    checksum: sha256:7675822292b593fd4c48133f131fc583e49bdf95f88699d14bca63bcc99a9e9a
+    name: ostree
+    evr: 2026.8-1.fc45
+    sourcerpm: ostree-2026.8-1.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/o/ostree-libs-2026.8-1.fc45.x86_64.rpm
+    repoid: updates
+    size: 502679
+    checksum: sha256:aab26427935b8af3cd4882065f4b2d077baa2d44eeeddd0417ad1ead76275ee8
+    name: ostree-libs
+    evr: 2026.8-1.fc45
+    sourcerpm: ostree-2026.8-1.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/p/pango-1.58.3-1.fc45.x86_64.rpm
     repoid: updates
     size: 378003
