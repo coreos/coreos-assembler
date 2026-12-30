@@ -1733,13 +1733,6 @@ arches:
     name: libvorbis
     evr: 1:1.3.7-21.fc45
     sourcerpm: libvorbis-1.3.7-21.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/libvpl-2.17.0-2.fc45.x86_64.rpm
-    repoid: fedora
-    size: 169364
-    checksum: sha256:22aaf54f233f7d1229a40e1cf9d2df6bd7091cc3eb35899ff214b856b4399df0
-    name: libvpl
-    evr: 1:2.17.0-2.fc45
-    sourcerpm: libvpl-2.17.0-2.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/l/libvpx-1.17.0-1.fc45.x86_64.rpm
     repoid: fedora
     size: 1267477
@@ -2867,13 +2860,6 @@ arches:
     name: python3-crochet
     evr: 2.1.1-14.fc45
     sourcerpm: python-crochet-2.1.1-14.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/p/python3-cryptography-50.0.0-1.fc45.x86_64.rpm
-    repoid: fedora
-    size: 1968264
-    checksum: sha256:061f0e30f0eed6789b231960a794e7701b346f2e63882151a5dfa778f44a1871
-    name: python3-cryptography
-    evr: 50.0.0-1.fc45
-    sourcerpm: python-cryptography-50.0.0-1.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/p/python3-dateutil-2.9.0.post0-15.fc45.noarch.rpm
     repoid: fedora
     size: 353076
@@ -3217,13 +3203,6 @@ arches:
     name: python3-puremagic
     evr: 2.2.0-3.fc45
     sourcerpm: python-puremagic-2.2.0-3.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/p/python3-pyOpenSSL-26.4.0-1.fc45.noarch.rpm
-    repoid: fedora
-    size: 129790
-    checksum: sha256:dee3569ac8fbcd7e7ca92af21d385e2de2f688039f9e53ae3845fa2cb3fe00dc
-    name: python3-pyOpenSSL
-    evr: 26.4.0-1.fc45
-    sourcerpm: pyOpenSSL-26.4.0-1.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/p/python3-pycodestyle-2.12.1-12.fc45.noarch.rpm
     repoid: fedora
     size: 109123
@@ -4001,13 +3980,6 @@ arches:
     name: zip
     evr: 3.0-46.fc45
     sourcerpm: zip-3.0-46.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os/Packages/z/zlib-ng-2.3.3-6.fc45.x86_64.rpm
-    repoid: fedora
-    size: 100482
-    checksum: sha256:fd78763d968253420d37bbdc062717484df27faf6a57446cd60d4e74ca2eaaf1
-    name: zlib-ng
-    evr: 2.3.3-6.fc45
-    sourcerpm: zlib-ng-2.3.3-6.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/7/7zip-26.06-1.fc45.x86_64.rpm
     repoid: updates
     size: 1353954
@@ -4988,13 +4960,13 @@ arches:
     name: libmd
     evr: 1.3.0-1.fc45
     sourcerpm: libmd-1.3.0-1.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/l/libnbd-1.25.9-2.fc45.x86_64.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/l/libnbd-1.25.10-1.fc45.x86_64.rpm
     repoid: updates
-    size: 201485
-    checksum: sha256:3aaf29f6483796511e97801bd84e77051c997a038adb4fb2290f7447df0423b9
+    size: 201680
+    checksum: sha256:09c60ff43c51b21c9f0023a19d1475d797c029cda6d125b73ca9cd0a72377ddb
     name: libnbd
-    evr: 1.25.9-2.fc45
-    sourcerpm: libnbd-1.25.9-2.fc45.src.rpm
+    evr: 1.25.10-1.fc45
+    sourcerpm: libnbd-1.25.10-1.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/l/libnotify-0.8.9-1.fc45.x86_64.rpm
     repoid: updates
     size: 58079
@@ -5149,6 +5121,13 @@ arches:
     name: libvirt-libs
     evr: 12.6.0-4.fc45
     sourcerpm: libvirt-12.6.0-4.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/l/libvpl-2.18.0-1.fc45.x86_64.rpm
+    repoid: updates
+    size: 168767
+    checksum: sha256:a9eda0a4fc9e0141c97e76969bd8ae669f0fab0f9942d3e8c7eaeabc5fd4d2b2
+    name: libvpl
+    evr: 1:2.18.0-1.fc45
+    sourcerpm: libvpl-2.18.0-1.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/l/libzip-1.12.1-1.fc45.x86_64.rpm
     repoid: updates
     size: 79337
@@ -5205,41 +5184,41 @@ arches:
     name: mdadm
     evr: 4.6-3.fc45
     sourcerpm: mdadm-4.6-3.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/m/mesa-dri-drivers-26.3.2-2.fc45.x86_64.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/m/mesa-dri-drivers-26.3.3-1.fc45.x86_64.rpm
     repoid: updates
-    size: 14769842
-    checksum: sha256:d6a934e28be296f2e8812bb0acd0efa2a3bdb385239d296062a3e933ae14596c
+    size: 14756498
+    checksum: sha256:cc90ab85178dee67941c910f87560f8afbc55bc4e554119ca6512ebe0d7ae227
     name: mesa-dri-drivers
-    evr: 26.3.2-2.fc45
-    sourcerpm: mesa-26.3.2-2.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/m/mesa-filesystem-26.3.2-2.fc45.x86_64.rpm
+    evr: 26.3.3-1.fc45
+    sourcerpm: mesa-26.3.3-1.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/m/mesa-filesystem-26.3.3-1.fc45.x86_64.rpm
     repoid: updates
-    size: 9059
-    checksum: sha256:33fd73a56d4644064ca3b14458dcb207c687f66aa7c5e9a41311d4f4b5d13e61
+    size: 9159
+    checksum: sha256:cd3c9bf85d1ae533b7911951eaa6c7eadc1e102a4265da8e46c25d04c7e5faa2
     name: mesa-filesystem
-    evr: 26.3.2-2.fc45
-    sourcerpm: mesa-26.3.2-2.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/m/mesa-libEGL-26.3.2-2.fc45.x86_64.rpm
+    evr: 26.3.3-1.fc45
+    sourcerpm: mesa-26.3.3-1.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/m/mesa-libEGL-26.3.3-1.fc45.x86_64.rpm
     repoid: updates
-    size: 145005
-    checksum: sha256:074ad5900cc8fc9455fddd73974cc44490fcea9f504fa06d37f3a8a9137b84d8
+    size: 145218
+    checksum: sha256:7073a2e56066e69a3e4a00f5c2dd56184ca962558476fbf5bc5858170bf0512f
     name: mesa-libEGL
-    evr: 26.3.2-2.fc45
-    sourcerpm: mesa-26.3.2-2.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/m/mesa-libGL-26.3.2-2.fc45.x86_64.rpm
+    evr: 26.3.3-1.fc45
+    sourcerpm: mesa-26.3.3-1.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/m/mesa-libGL-26.3.3-1.fc45.x86_64.rpm
     repoid: updates
-    size: 146352
-    checksum: sha256:5fdddf5bb3d398014bb0a25758e4d370d07b20350c79d703f0eaea2768a57005
+    size: 146441
+    checksum: sha256:2147e6af863e61a7d9d7e4a842cf26eaed602dc9e19a47a625b07db83e014173
     name: mesa-libGL
-    evr: 26.3.2-2.fc45
-    sourcerpm: mesa-26.3.2-2.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/m/mesa-libgbm-26.3.2-2.fc45.x86_64.rpm
+    evr: 26.3.3-1.fc45
+    sourcerpm: mesa-26.3.3-1.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/m/mesa-libgbm-26.3.3-1.fc45.x86_64.rpm
     repoid: updates
-    size: 15223
-    checksum: sha256:7b48523cffe959e0f7bf6b87999b7661901d354708371fc89ec1c30ca1ee535e
+    size: 15306
+    checksum: sha256:7cf5ed2e50175631b41331973be99d90837ccdcab67f05e5a6e8256752913462
     name: mesa-libgbm
-    evr: 26.3.2-2.fc45
-    sourcerpm: mesa-26.3.2-2.fc45.src.rpm
+    evr: 26.3.3-1.fc45
+    sourcerpm: mesa-26.3.3-1.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/m/meson-srpm-macros-1.12.1-3.fc45.noarch.rpm
     repoid: updates
     size: 12196
@@ -5499,20 +5478,20 @@ arches:
     name: pango
     evr: 1.58.3-1.fc45
     sourcerpm: pango-1.58.3-1.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/p/passt-0^20261204.ga39d958-1.fc45.x86_64.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/p/passt-0^20261223.g4f22a85-1.fc45.x86_64.rpm
     repoid: updates
-    size: 361270
-    checksum: sha256:79d9e7aec639998924225658e0677939d155f85b3538f6a6149897a7d5fae6b3
+    size: 363615
+    checksum: sha256:d73d49af15a1f6b8aff780363fefa5224fcef56cf00375000163d2ca8f3c1ecc
     name: passt
-    evr: 0^20261204.ga39d958-1.fc45
-    sourcerpm: passt-0^20261204.ga39d958-1.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/p/passt-selinux-0^20261204.ga39d958-1.fc45.noarch.rpm
+    evr: 0^20261223.g4f22a85-1.fc45
+    sourcerpm: passt-0^20261223.g4f22a85-1.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/p/passt-selinux-0^20261223.g4f22a85-1.fc45.noarch.rpm
     repoid: updates
-    size: 31290
-    checksum: sha256:27a3364703d54e44e613bbdcf9e8a76787b5edd3cdfabc995be04a8cf86b8a77
+    size: 31286
+    checksum: sha256:a2633aca88f5fa19df0877273c6d45f68eeb46be5ed98ab06cbb30e906050c18
     name: passt-selinux
-    evr: 0^20261204.ga39d958-1.fc45
-    sourcerpm: passt-0^20261204.ga39d958-1.fc45.src.rpm
+    evr: 0^20261223.g4f22a85-1.fc45
+    sourcerpm: passt-0^20261223.g4f22a85-1.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/p/patch-2.8.1-1.fc45.x86_64.rpm
     repoid: updates
     size: 117391
@@ -5751,6 +5730,13 @@ arches:
     name: python3-createrepo_c
     evr: 1.2.6-1.fc45
     sourcerpm: createrepo_c-1.2.6-1.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/p/python3-cryptography-51.0.1-1.fc45.x86_64.rpm
+    repoid: updates
+    size: 2027018
+    checksum: sha256:229879c4ed6de9294cd42267bf9b6366f3c18ecfe118535fc5b22ae584469976
+    name: python3-cryptography
+    evr: 51.0.1-1.fc45
+    sourcerpm: python-cryptography-51.0.1-1.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/p/python3-dbus-1.5.1-1.fc45.x86_64.rpm
     repoid: updates
     size: 168087
@@ -5835,6 +5821,13 @@ arches:
     name: python3-platformdirs
     evr: 4.13.5-1.fc45
     sourcerpm: python-platformdirs-4.13.5-1.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/p/python3-pyOpenSSL-26.5.1-1.fc45.noarch.rpm
+    repoid: updates
+    size: 130638
+    checksum: sha256:65b21908cd55c4b5af4f20bff5c1fe3cee1111ae1246b309cdbaefefadb495ed
+    name: python3-pyOpenSSL
+    evr: 26.5.1-1.fc45
+    sourcerpm: pyOpenSSL-26.5.1-1.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/p/python3-pyasn1-0.6.5-1.fc45.noarch.rpm
     repoid: updates
     size: 207223
@@ -5891,13 +5884,13 @@ arches:
     name: python3-s3transfer
     evr: 0.19.3-1.fc45
     sourcerpm: python-s3transfer-0.19.3-1.fc45.src.rpm
-  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/p/python3-typer-0.29.3-1.fc45.noarch.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/p/python3-typer-0.29.5-1.fc45.noarch.rpm
     repoid: updates
-    size: 348173
-    checksum: sha256:9aee55763e20eacad9be61029fda3c9ac594fbfe0d3ccc22c3d9ca79f2e7b7ef
+    size: 351957
+    checksum: sha256:763ff9546ace9cd24b71ce6dd9f5087ecda0bcbcff78fa290a8bdc81e110aa0c
     name: python3-typer
-    evr: 0.29.3-1.fc45
-    sourcerpm: python-typer-0.29.3-1.fc45.src.rpm
+    evr: 0.29.5-1.fc45
+    sourcerpm: python-typer-0.29.5-1.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/p/python3-typing-inspection-0.4.5-2.fc45.noarch.rpm
     repoid: updates
     size: 35411
@@ -6759,6 +6752,13 @@ arches:
     name: yama-ptrace-enable
     evr: 0.197-1.fc45
     sourcerpm: elfutils-0.197-1.fc45.src.rpm
+  - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/z/zlib-ng-2.3.3-7.fc45.x86_64.rpm
+    repoid: updates
+    size: 100313
+    checksum: sha256:0fd26312e52ad891f760202fd29f9ce0e0e499e208a9182c2566dacafc77b4b7
+    name: zlib-ng
+    evr: 2.3.3-7.fc45
+    sourcerpm: zlib-ng-2.3.3-7.fc45.src.rpm
   - url: https://download-ib01.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64/Packages/z/zvbi-0.2.46-1.fc45.x86_64.rpm
     repoid: updates
     size: 453940
